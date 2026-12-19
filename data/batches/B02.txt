@@ -1,0 +1,12 @@
+mn19 all 0 26 2414
+dn2 part04 196 209 2088
+dn1 part03 167 196 2040
+mn101 part01 26 78 2015
+mn11 all 0 37 1970
+an4.200 all 0 21 1739
+ud5.6 all 0 26 1503
+mn35 part01 57 79 1444
+an10.24 all 0 9 1008
+an5.57 all 0 36 928
+snp5.9 all 0 34 104
+snp1.7 fix 0 0 0

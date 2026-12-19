@@ -1,0 +1,497 @@
+{
+"uid": "snp1.12",
+"src": "KN__StNp__StNp1_12.html",
+"title": "1:12 The Sage",
+"thanissaro": [
+"Danger is born from intimacy,1",
+"a home gives birth to dust.2",
+"Free from a home,",
+"free from intimacy:",
+"Such is the vision of the sage.3",
+"Who, destroying what’s born,",
+"wouldn’t plant (again)",
+"or nourish what’s taking birth:",
+"They call him the wandering, solitary sage.",
+"He, the great seer",
+"has seen",
+"the state of peace.",
+"Considering the ground,",
+"crushing the seed,",
+"he wouldn’t nourish the sap4",
+"—truly a sage—",
+"seer of the ending of birth,",
+"abandoning conjecture,",
+"he cannot be classified.",
+"Knowing all dwellings,5",
+"not longing for any one anywhere",
+"—truly a sage—",
+"with no coveting, without greed,",
+"he does not build,6",
+"for he has gone beyond.",
+"Conquering all",
+"knowing all,",
+"wise.",
+"With regard to all things:",
+"unsmeared.",
+"Abandoning all,",
+"in the ending of craving,",
+"released:",
+"The enlightened call him a sage.",
+"With discernment his strength,",
+"well-endowed in habit & practice,",
+"centered,",
+"delighting in jhāna,",
+"mindful,",
+"released from attachments,",
+"free from rigidity, free",
+"from effluent7:",
+"The enlightened call him a sage.",
+"The solitary wandering sage,",
+"uncomplacent, unshaken by praise or blame—",
+"unstartled, like a lion at sounds,",
+"uncaught, like the wind in a net,",
+"unsmeared, like a lotus in water,8",
+"leader of others, by others unled:",
+"The enlightened call him a sage.",
+"Who becomes",
+"like the pillar at a bathing ford,9",
+"when others speak in extremes;",
+"he, without passion,",
+"his senses well-centered:",
+"The enlightened call him a sage.",
+"Truly poised, straight as a shuttle,10",
+"he loathes evil actions.",
+"Pondering what is consonant & discordant11:",
+"The enlightened call him a sage.",
+"Restrained in mind, he does no evil.",
+"Young & middle-aged,",
+"the sage self-controlled,",
+"never angered, he angers none:",
+"The enlightened call him a sage.",
+"From the best",
+"the middling",
+"the leftovers",
+"he receives alms.",
+"Sustaining himself on what others give,",
+"neither flattering",
+"nor speaking disparagement:",
+"The enlightened call him a sage.",
+"The wandering sage",
+"abstaining from sex,",
+"in youth bound by no one,",
+"abstaining from intoxication12",
+"complacency,",
+"totally apart:",
+"The enlightened call him a sage.",
+"Knowing the world,",
+"seeing the highest goal,",
+"crossing the ocean,13 the flood,14",
+"—Such15—",
+"his chains broken,",
+"unattached,",
+"without effluent:",
+"The enlightened call him a sage.",
+"These two are different,",
+"they dwell far apart:",
+"the householder supporting a wife",
+"and the unselfish one, of good practices.",
+"Slaying other beings, the householder",
+"is unrestrained.",
+"Constantly the sage protects other beings,",
+"is controlled.",
+"Just as the crested,",
+"blue-necked peacock,",
+"when flying,",
+"never matches",
+"the wild goose",
+"in speed,",
+"even so the householder",
+"never keeps up with the monk—",
+"the sage secluded",
+"in the forest,",
+"doing jhāna.",
+"vv. 207–221"
+],
+"segments": [
+[
+"snp1.12:0.1",
+"Sutta Nipāta 1.12",
+"Anthology of Discourses 1.12"
+],
+[
+"snp1.12:0.2",
+"Munisutta",
+"The Sage"
+],
+[
+"snp1.12:1.1",
+"Santhavāto bhayaṁ jātaṁ,",
+"Peril stems from intimacy,"
+],
+[
+"snp1.12:1.2",
+"niketā jāyate rajo;",
+"dust comes from an abode."
+],
+[
+"snp1.12:1.3",
+"Aniketamasanthavaṁ,",
+"Freedom from abode and intimacy:"
+],
+[
+"snp1.12:1.4",
+"etaṁ ve munidassanaṁ.",
+"that is the sage’s vision."
+],
+[
+"snp1.12:2.1",
+"Yo jātamucchijja na ropayeyya,",
+"Having cut down what’s grown, <j>they wouldn’t replant,"
+],
+[
+"snp1.12:2.2",
+"Jāyantamassa nānuppavecche;",
+"nor would they nurture what’s growing."
+],
+[
+"snp1.12:2.3",
+"Tamāhu ekaṁ muninaṁ carantaṁ,",
+"That’s who they call a sage wandering alone,"
+],
+[
+"snp1.12:2.4",
+"Addakkhi so santipadaṁ mahesi.",
+"the great seer has seen the state of peace."
+],
+[
+"snp1.12:3.1",
+"Saṅkhāya vatthūni pamāya bījaṁ,",
+"Having appraised the fields and measured the seeds,"
+],
+[
+"snp1.12:3.2",
+"Sinehamassa nānuppavecche;",
+"they wouldn’t nurture them with moisture."
+],
+[
+"snp1.12:3.3",
+"Sa ve munī jātikhayantadassī,",
+"Truly that sage who sees the ending of rebirth"
+],
+[
+"snp1.12:3.4",
+"Takkaṁ pahāya na upeti saṅkhaṁ.",
+"has left speculation behind and is beyond reckoning."
+],
+[
+"snp1.12:4.1",
+"Aññāya sabbāni nivesanāni,",
+"Understanding all the planes of rebirth,"
+],
+[
+"snp1.12:4.2",
+"Anikāmayaṁ aññatarampi tesaṁ;",
+"not wanting a single one of them;"
+],
+[
+"snp1.12:4.3",
+"Sa ve munī vītagedho agiddho,",
+"truly that sage freed of greed"
+],
+[
+"snp1.12:4.4",
+"Nāyūhatī pāragato hi hoti.",
+"need not swim, <j>for they have reached the far shore."
+],
+[
+"snp1.12:5.1",
+"Sabbābhibhuṁ sabbaviduṁ sumedhaṁ,",
+"The vanquisher of all, knower of all, so very intelligent,"
+],
+[
+"snp1.12:5.2",
+"Sabbesu dhammesu anūpalittaṁ;",
+"unsullied in the midst of all things,"
+],
+[
+"snp1.12:5.3",
+"Sabbañjahaṁ taṇhakkhaye vimuttaṁ,",
+"has given up all, freed in the ending of craving:"
+],
+[
+"snp1.12:5.4",
+"Taṁ vāpi dhīrā muni vedayanti.",
+"that’s who the attentive know as a sage."
+],
+[
+"snp1.12:6.1",
+"Paññābalaṁ sīlavatūpapannaṁ,",
+"Strong in wisdom, <j>with precepts and observances intact,"
+],
+[
+"snp1.12:6.2",
+"Samāhitaṁ jhānarataṁ satīmaṁ;",
+"serene, loving absorption, mindful,"
+],
+[
+"snp1.12:6.3",
+"Saṅgā pamuttaṁ akhilaṁ anāsavaṁ,",
+"released from chains, kind, undefiled:"
+],
+[
+"snp1.12:6.4",
+"Taṁ vāpi dhīrā muni vedayanti.",
+"that’s who the attentive know as a sage."
+],
+[
+"snp1.12:7.1",
+"Ekaṁ carantaṁ munimappamattaṁ,",
+"The diligent sage wandering alone,"
+],
+[
+"snp1.12:7.2",
+"Nindāpasaṁsāsu avedhamānaṁ;",
+"is unshaken by blame and praise—"
+],
+[
+"snp1.12:7.3",
+"Sīhaṁva saddesu asantasantaṁ,",
+"like a lion not startled by sounds,"
+],
+[
+"snp1.12:7.4",
+"Vātaṁva jālamhi asajjamānaṁ;",
+"like wind not caught in a net,"
+],
+[
+"snp1.12:7.5",
+"Padmaṁva toyena alippamānaṁ,",
+"like water not sticking to a lotus."
+],
+[
+"snp1.12:7.6",
+"Netāramaññesamanaññaneyyaṁ;",
+"Leader of others, not by others led:"
+],
+[
+"snp1.12:7.7",
+"Taṁ vāpi dhīrā muni vedayanti.",
+"that’s who the attentive know as a sage."
+],
+[
+"snp1.12:8.1",
+"Yo ogahaṇe thambhorivābhijāyati,",
+"Steady as a post in a bathing-place"
+],
+[
+"snp1.12:8.2",
+"Yasmiṁ pare vācāpariyantaṁ vadanti;",
+"when others speak endlessly against them,"
+],
+[
+"snp1.12:8.3",
+"Taṁ vītarāgaṁ susamāhitindriyaṁ,",
+"freed of greed, with senses stilled:"
+],
+[
+"snp1.12:8.4",
+"Taṁ vāpi dhīrā muni vedayanti.",
+"that’s who the attentive know as a sage."
+],
+[
+"snp1.12:9.1",
+"Yo ve ṭhitatto tasaraṁva ujju,",
+"Steadfast, straight as a spindle,"
+],
+[
+"snp1.12:9.2",
+"Jigucchati kammehi pāpakehi;",
+"horrified by wicked deeds,"
+],
+[
+"snp1.12:9.3",
+"Vīmaṁsamāno visamaṁ samañca,",
+"discerning the just and the unjust:"
+],
+[
+"snp1.12:9.4",
+"Taṁ vāpi dhīrā muni vedayanti.",
+"that’s who the attentive know as a sage."
+],
+[
+"snp1.12:10.1",
+"Yo saññatatto na karoti pāpaṁ,",
+"Restrained, they do no evil,"
+],
+[
+"snp1.12:10.2",
+"Daharo majjhimo ca muni yatatto;",
+"young or middle-aged, the sage is self-controlled."
+],
+[
+"snp1.12:10.3",
+"Arosaneyyo na so roseti kañci,",
+"Irreproachable, he does not insult anyone:"
+],
+[
+"snp1.12:10.4",
+"Taṁ vāpi dhīrā muni vedayanti.",
+"that’s who the attentive know as a sage."
+],
+[
+"snp1.12:11.1",
+"Yadaggato majjhato sesato vā,",
+"When one who lives on charity receives alms,"
+],
+[
+"snp1.12:11.2",
+"Piṇḍaṁ labhetha paradattūpajīvī;",
+"from the top, the middle, or the leftovers,"
+],
+[
+"snp1.12:11.3",
+"Nālaṁ thutuṁ nopi nipaccavādī,",
+"they think it unworthy to praise or put down:"
+],
+[
+"snp1.12:11.4",
+"Taṁ vāpi dhīrā muni vedayanti.",
+"that’s who the attentive know as a sage."
+],
+[
+"snp1.12:12.1",
+"Muniṁ carantaṁ virataṁ methunasmā,",
+"The sage lives refraining from sex,"
+],
+[
+"snp1.12:12.2",
+"Yo yobbane nopanibajjhate kvaci;",
+"even when young is not tied down,"
+],
+[
+"snp1.12:12.3",
+"Madappamādā virataṁ vippamuttaṁ,",
+"refraining from indulgence and negligence, freed:"
+],
+[
+"snp1.12:12.4",
+"Taṁ vāpi dhīrā muni vedayanti.",
+"that’s who the attentive know as a sage."
+],
+[
+"snp1.12:13.1",
+"Aññāya lokaṁ paramatthadassiṁ,",
+"Understanding the world, <j>the seer of the ultimate goal,"
+],
+[
+"snp1.12:13.2",
+"Oghaṁ samuddaṁ atitariya tādiṁ;",
+"the unaffected one, <j>having crossed the flood and the ocean,"
+],
+[
+"snp1.12:13.3",
+"Taṁ chinnaganthaṁ asitaṁ anāsavaṁ,",
+"has cut the ties, unattached and undefiled:"
+],
+[
+"snp1.12:13.4",
+"Taṁ vāpi dhīrā muni vedayanti.",
+"that’s who the attentive know as a sage."
+],
+[
+"snp1.12:14.1",
+"Asamā ubho dūravihāravuttino,",
+"The two are not the same, <j>far apart in lifestyle and conduct—"
+],
+[
+"snp1.12:14.2",
+"Gihī dāraposī amamo ca subbato;",
+"the householder providing for a wife, <j>and the selfless one true to their vows."
+],
+[
+"snp1.12:14.3",
+"Parapāṇarodhāya gihī asaññato,",
+"The unrestrained householder kills other creatures,"
+],
+[
+"snp1.12:14.4",
+"Niccaṁ munī rakkhati pāṇine yato.",
+"while the restrained sage <j>always protects living creatures."
+],
+[
+"snp1.12:15.1",
+"Sikhī yathā nīlagīvo vihaṅgamo,",
+"As the crested blue-necked peacock <j>flying through the sky"
+],
+[
+"snp1.12:15.2",
+"Haṁsassa nopeti javaṁ kudācanaṁ;",
+"never approaches the speed of the swan,"
+],
+[
+"snp1.12:15.3",
+"Evaṁ gihī nānukaroti bhikkhuno,",
+"so the householder cannot compete <j>with the mendicant,"
+],
+[
+"snp1.12:15.4",
+"Munino vivittassa vanamhi jhāyatoti.",
+"the sage meditating secluded in the woods."
+],
+[
+"snp1.12:15.5",
+"Munisuttaṁ dvādasamaṁ.",
+""
+],
+[
+"snp1.12:15.6",
+"Uragavaggo paṭhamo.",
+""
+],
+[
+"snp1.12:16.0",
+"Tassuddānaṁ",
+""
+],
+[
+"snp1.12:16.1",
+"Urago dhaniyo ceva,",
+""
+],
+[
+"snp1.12:16.2",
+"visāṇañca tathā kasi;",
+""
+],
+[
+"snp1.12:16.3",
+"Cundo parābhavo ceva,",
+""
+],
+[
+"snp1.12:16.4",
+"vasalo mettabhāvanā.",
+""
+],
+[
+"snp1.12:17.1",
+"Sātāgiro āḷavako,",
+""
+],
+[
+"snp1.12:17.2",
+"Vijayo ca tathā muni;",
+""
+],
+[
+"snp1.12:17.3",
+"Dvādasetāni suttāni,",
+""
+],
+[
+"snp1.12:17.4",
+"Uragavaggoti vuccatīti.",
+""
+]
+]
+}

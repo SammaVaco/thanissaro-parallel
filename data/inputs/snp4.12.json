@@ -1,0 +1,479 @@
+{
+"uid": "snp4.12",
+"src": "KN__StNp__StNp4_12.html",
+"title": "4:12 The Lesser Array",
+"thanissaro": [
+"“Dwelling on",
+"their own views,",
+"quarreling,",
+"different skilled people say:",
+"‘Whoever knows this, understands Dhamma.",
+"Whoever rejects this, is",
+"imperfect.’",
+"Thus quarreling, they dispute:",
+"‘My opponent’s a fool & unskilled.’",
+"Which of these statements is true",
+"when all of them say they are skilled?”",
+"“If, in not accepting",
+"an opponent’s doctrine,",
+"one’s a fool, a beast of inferior discernment,",
+"then all are fools of inferior discernment—",
+"all of these",
+"who dwell on their views.",
+"But if, in siding with a view,",
+"one’s cleansed,",
+"with discernment made pure,",
+"sensible, skilled,",
+"then none of them",
+"are of inferior discernment,",
+"for all of them",
+"have their own views.",
+"I don’t say, ‘That’s how it is,’",
+"the way fools tell one another.",
+"They each make out their views to be true",
+"and so regard their opponents as fools.”",
+"“What some say is true",
+"—’That’s how it is’—",
+"others say is ‘falsehood, a lie.’",
+"Thus quarreling, they dispute.",
+"Why can’t contemplatives",
+"say one thing & the same?”",
+"“The truth is one,1",
+"there is no second",
+"about which a person who knows it",
+"would argue with one who knows.",
+"Contemplatives promote",
+"their various own truths,",
+"that’s why they don’t say",
+"one thing & the same.”",
+"“But why do they say",
+"various truths,",
+"those who say they are skilled?",
+"Have they learned many various truths",
+"or do they follow conjecture?”",
+"“Apart from their perception",
+"there are no",
+"many",
+"various",
+"constant truths",
+"in the world.2",
+"Theorizing conjectures",
+"with regard to views,",
+"they speak of a pair: true",
+"& false.",
+"Dependent on what’s seen,",
+"heard,",
+"& sensed,",
+"dependent on habits & practices,",
+"one shows disdain [for others].",
+"Taking a stance on his decisions,",
+"praising himself, he says,",
+"‘My opponent’s a fool & unskilled.’",
+"That by which",
+"he regards his opponents as fools",
+"is that by which",
+"he says he is skilled.",
+"Calling himself skilled,",
+"he despises another",
+"who speaks the same way.",
+"Agreeing on a view gone out of bounds,",
+"drunk with conceit, imagining himself perfect,",
+"he has consecrated, with his own mind,",
+"himself",
+"as well as his view.",
+"If, by an opponent’s word,",
+"one’s inferior,",
+"the opponent’s",
+"of inferior discernment as well.",
+"But if, by one’s own word",
+"one’s an attainer-of-knowledge, enlightened,",
+"no one",
+"among contemplatives",
+"is a fool.",
+"‘Those who approve of a doctrine other than this",
+"are lacking in purity,",
+"imperfect.’",
+"That’s what the many sectarians say,",
+"for they’re smitten with passion",
+"for their own views.",
+"‘Only here is there purity,’",
+"that’s what they say.",
+"‘In no other doctrine",
+"is purity,’ they say.",
+"That’s how the many sectarians",
+"are entrenched,",
+"speaking firmly there",
+"concerning their own path.",
+"Speaking firmly concerning your own path,",
+"what opponent here would you take as a fool?",
+"You’d simply bring strife on yourself",
+"if you said your opponent’s a fool",
+"with an impure doctrine.",
+"Taking a stance on your decisions,",
+"& yourself as your measure,",
+"you dispute further down",
+"into the world.",
+"But a person who’s abandoned",
+"all decisions",
+"creates no strife",
+"in the world.”",
+"vv. 878–894"
+],
+"segments": [
+[
+"snp4.12:0.1",
+"Sutta Nipāta 4.12",
+"Anthology of Discourses 4.12"
+],
+[
+"snp4.12:0.2",
+"Cūḷabyūhasutta",
+"The Shorter Discourse on Arrayed For Battle"
+],
+[
+"snp4.12:1.1",
+"“Sakaṁsakaṁdiṭṭhiparibbasānā,",
+"“Each maintaining their own view,"
+],
+[
+"snp4.12:1.2",
+"Viggayha nānā kusalā vadanti;",
+"those who are skilled disagree, arguing:"
+],
+[
+"snp4.12:1.3",
+"Yo evaṁ jānāti sa vedi dhammaṁ,",
+"‘Whoever sees it this way <j>understands the teaching;"
+],
+[
+"snp4.12:1.4",
+"Idaṁ paṭikkosamakevalī so.",
+"those who reject this are inadequate.’"
+],
+[
+"snp4.12:2.1",
+"Evampi viggayha vivādayanti,",
+"So arguing, they dispute,"
+],
+[
+"snp4.12:2.2",
+"Bālo paro akkusaloti cāhu;",
+"saying, ‘The other is a fool, an amateur!’"
+],
+[
+"snp4.12:2.3",
+"Sacco nu vādo katamo imesaṁ,",
+"Which of these is a true statement,"
+],
+[
+"snp4.12:2.4",
+"Sabbeva hīme kusalāvadānā”.",
+"for all of them profess to be experts?”"
+],
+[
+"snp4.12:3.1",
+"“Parassa ce dhammamanānujānaṁ,",
+"“If not accepting another’s teaching"
+],
+[
+"snp4.12:3.2",
+"Bālomako hoti nihīnapañño;",
+"makes you a useless fool lacking wisdom,"
+],
+[
+"snp4.12:3.3",
+"Sabbeva bālā sunihīnapaññā,",
+"then they’re all fools lacking wisdom,"
+],
+[
+"snp4.12:3.4",
+"Sabbevime diṭṭhiparibbasānā.",
+"for they all maintain their own view."
+],
+[
+"snp4.12:4.1",
+"Sandiṭṭhiyā ceva na vīvadātā,",
+"But if having your own view makes you pristine—"
+],
+[
+"snp4.12:4.2",
+"Saṁsuddhapaññā kusalā mutīmā;",
+"pure in wisdom, expert and thoughtful—"
+],
+[
+"snp4.12:4.3",
+"Na tesaṁ koci parihīnapañño,",
+"then none of them lack wisdom,"
+],
+[
+"snp4.12:4.4",
+"Diṭṭhī hi tesampi tathā samattā.",
+"for such is the view they have all embraced."
+],
+[
+"snp4.12:5.1",
+"Na vāhametaṁ tathiyanti brūmi,",
+"I do not say that it is correct"
+],
+[
+"snp4.12:5.2",
+"Yamāhu bālā mithu aññamaññaṁ;",
+"when they call each other fools."
+],
+[
+"snp4.12:5.3",
+"Sakaṁ sakaṁ diṭṭhimakaṁsu saccaṁ,",
+"Each has built up their own view to be the truth,"
+],
+[
+"snp4.12:5.4",
+"Tasmā hi bāloti paraṁ dahanti”.",
+"which is why they take the other as a fool.”"
+],
+[
+"snp4.12:6.1",
+"“Yamāhu saccaṁ tathiyanti eke,",
+"“What some say is true and correct,"
+],
+[
+"snp4.12:6.2",
+"Tamāhu aññe tucchaṁ musāti;",
+"others say is hollow and false."
+],
+[
+"snp4.12:6.3",
+"Evampi vigayha vivādayanti,",
+"So arguing, they dispute;"
+],
+[
+"snp4.12:6.4",
+"Kasmā na ekaṁ samaṇā vadanti”.",
+"why don’t ascetics say the same thing?”"
+],
+[
+"snp4.12:7.1",
+"“Ekañhi saccaṁ na dutīyamatthi,",
+"“The truth is one, there is no second,"
+],
+[
+"snp4.12:7.2",
+"Yasmiṁ pajā no vivade pajānaṁ;",
+"understanding which folk would not dispute."
+],
+[
+"snp4.12:7.3",
+"Nānā te saccāni sayaṁ thunanti,",
+"But those ascetics each boast of different truths;"
+],
+[
+"snp4.12:7.4",
+"Tasmā na ekaṁ samaṇā vadanti”.",
+"that’s why they don’t say the same thing.”"
+],
+[
+"snp4.12:8.1",
+"“Kasmā nu saccāni vadanti nānā,",
+"“But why do they speak of different truths,"
+],
+[
+"snp4.12:8.2",
+"Pavādiyāse kusalāvadānā;",
+"these proponents who profess to be experts?"
+],
+[
+"snp4.12:8.3",
+"Saccāni sutāni bahūni nānā,",
+"Are there really so many different truths,"
+],
+[
+"snp4.12:8.4",
+"Udāhu te takkamanussaranti”.",
+"or do they just follow their own lines of reasoning?”"
+],
+[
+"snp4.12:9.1",
+"“Na heva saccāni bahūni nānā,",
+"“No, there are not many different truths"
+],
+[
+"snp4.12:9.2",
+"Aññatra saññāya niccāni loke;",
+"that, apart from perception, <j>are lasting in the world."
+],
+[
+"snp4.12:9.3",
+"Takkañca diṭṭhīsu pakappayitvā,",
+"Having formed their reasoning <j>regarding different views,"
+],
+[
+"snp4.12:9.4",
+"Saccaṁ musāti dvayadhammamāhu.",
+"they say there are two things: true and false."
+],
+[
+"snp4.12:10.1",
+"Diṭṭhe sute sīlavate mute vā,",
+"The seen, heard, or thought, <j>or precepts or vows—"
+],
+[
+"snp4.12:10.2",
+"Ete ca nissāya vimānadassī;",
+"based on these they show disdain."
+],
+[
+"snp4.12:10.3",
+"Vinicchaye ṭhatvā pahassamāno,",
+"Standing in judgment, they scoff,"
+],
+[
+"snp4.12:10.4",
+"Bālo paro akkusaloti cāha.",
+"saying, ‘The other is a fool, an amateur!’"
+],
+[
+"snp4.12:11.1",
+"Yeneva bāloti paraṁ dahāti,",
+"They take the other as a fool on the same grounds"
+],
+[
+"snp4.12:11.2",
+"Tenātumānaṁ kusaloti cāha;",
+"that they speak of themselves as an expert."
+],
+[
+"snp4.12:11.3",
+"Sayamattanā so kusalāvadāno,",
+"Professing to be expert on their own authority,"
+],
+[
+"snp4.12:11.4",
+"Aññaṁ vimāneti tadeva pāva.",
+"they disdain the other while saying the same thing."
+],
+[
+"snp4.12:12.1",
+"Atisāradiṭṭhiyā so samatto,",
+"They are perfect, <j>according to their own extreme view;"
+],
+[
+"snp4.12:12.2",
+"Mānena matto paripuṇṇamānī;",
+"drunk on conceit, imagining themselves proficient."
+],
+[
+"snp4.12:12.3",
+"Sayameva sāmaṁ manasābhisitto,",
+"They have anointed themselves in their own mind,"
+],
+[
+"snp4.12:12.4",
+"Diṭṭhī hi sā tassa tathā samattā.",
+"for such is the view they have embraced."
+],
+[
+"snp4.12:13.1",
+"Parassa ce hi vacasā nihīno,",
+"If the word of your opponent makes you deficient,"
+],
+[
+"snp4.12:13.2",
+"Tumo sahā hoti nihīnapañño;",
+"then they too are lacking wisdom."
+],
+[
+"snp4.12:13.3",
+"Atha ce sayaṁ vedagū hoti dhīro,",
+"But if on your own authority <j>you’re a knowledge master, an attentive one,"
+],
+[
+"snp4.12:13.4",
+"Na koci bālo samaṇesu atthi.",
+"then there are no fools among the ascetics."
+],
+[
+"snp4.12:14.1",
+"Aññaṁ ito yābhivadanti dhammaṁ,",
+"‘Those who proclaim a teaching other than this"
+],
+[
+"snp4.12:14.2",
+"Aparaddhā suddhimakevalī te;",
+"have fallen short of purity, and are inadequate’:"
+],
+[
+"snp4.12:14.3",
+"Evampi titthyā puthuso vadanti,",
+"so say each one of the sectarians,"
+],
+[
+"snp4.12:14.4",
+"Sandiṭṭhirāgena hi tebhirattā.",
+"for they are deeply attached to their own view."
+],
+[
+"snp4.12:15.1",
+"Idheva suddhiṁ iti vādayanti,",
+"‘Here alone is purity,’ they say,"
+],
+[
+"snp4.12:15.2",
+"Nāññesu dhammesu visuddhimāhu;",
+"denying that there is purification in other teachings."
+],
+[
+"snp4.12:15.3",
+"Evampi titthyā puthuso niviṭṭhā,",
+"Thus each one of the sectarians, being dogmatic,"
+],
+[
+"snp4.12:15.4",
+"Sakāyane tattha daḷhaṁ vadānā.",
+"speaks forcefully within the context <j>of their own journey."
+],
+[
+"snp4.12:16.1",
+"Sakāyane vāpi daḷhaṁ vadāno,",
+"But in that case, so long as they are speaking forcefully <j>of their own journey,"
+],
+[
+"snp4.12:16.2",
+"Kamettha bāloti paraṁ daheyya;",
+"how can they take the other as a fool?"
+],
+[
+"snp4.12:16.3",
+"Sayaṁva so medhagamāvaheyya,",
+"They are the ones who provoke conflict"
+],
+[
+"snp4.12:16.4",
+"Paraṁ vadaṁ bālamasuddhidhammaṁ.",
+"when they call the other a fool <j>with an impure teaching."
+],
+[
+"snp4.12:17.1",
+"Vinicchaye ṭhatvā sayaṁ pamāya,",
+"Standing in judgment, <j>measuring by their own standard,"
+],
+[
+"snp4.12:17.2",
+"Uddhaṁsa lokasmiṁ vivādameti;",
+"they dispute with the world more and more."
+],
+[
+"snp4.12:17.3",
+"Hitvāna sabbāni vinicchayāni,",
+"But a personage who has given up all judgments"
+],
+[
+"snp4.12:17.4",
+"Na medhagaṁ kubbati jantu loke”ti.",
+"creates no conflict in the world.”"
+],
+[
+"snp4.12:17.5",
+"Cūḷabyūhasuttaṁ dvādasamaṁ.",
+""
+]
+]
+}

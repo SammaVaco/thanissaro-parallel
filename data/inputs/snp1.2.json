@@ -1,0 +1,564 @@
+{
+"uid": "snp1.2",
+"src": "KN__StNp__StNp1_2.html",
+"title": "1:2 Dhaniya the Cattleman",
+"thanissaro": [
+"Dhaniya the cattleman:1",
+"“The rice is cooked,",
+"my milking done.",
+"I live with my people",
+"along the banks of the Mahi;",
+"my hut is roofed, my fire lit:",
+"So if you want, rain-god,",
+"go ahead & rain.”",
+"The Buddha:",
+"“Free from anger,",
+"my rigidity gone,2",
+"I live for one night",
+"along the banks of the Mahi;",
+"my hut’s roof is open, my fire out.3",
+"So if you want, rain-god,",
+"go ahead & rain.”",
+"Dhaniya:",
+"“No mosquitoes or gadflies",
+"are to be found.",
+"The cows range in the marshy meadow",
+"where the grasses flourish.",
+"They could stand the rain if it came:",
+"So if you want, rain-god,",
+"go ahead & rain.”",
+"The Buddha:",
+"“A raft, well-made,",
+"has been lashed together.4",
+"Having crossed over,",
+"gone to the far shore,",
+"I’ve subdued the flood.",
+"No need for a raft",
+"is to be found5:",
+"So if you want, rain-god,",
+"go ahead & rain.”",
+"Dhaniya:",
+"“My wife is composed, not wanton,",
+"is charming, has lived with me long.",
+"I hear no evil about her at all:",
+"So if you want, rain-god,",
+"go ahead & rain.”",
+"The Buddha:",
+"“My mind is composed, released,",
+"has long been nurtured, well tamed.",
+"No evil is to be found in me:",
+"So if you want, rain-god,",
+"go ahead & rain.”",
+"Dhaniya:",
+"“I support myself on my earnings.",
+"My sons live in harmony,",
+"free from disease.",
+"I hear no evil about them at all:",
+"So if you want, rain-god,",
+"go ahead & rain.”",
+"The Buddha:",
+"“I’m in no one’s employ,6",
+"I wander the whole world",
+"on the reward [of my Awakening].",
+"No need for earnings",
+"is to be found:",
+"So if you want, rain-god,",
+"go ahead & rain.”",
+"Dhaniya:",
+"“There are cows, young bulls,",
+"cows in calf, & breeding cows,",
+"& a great bull, the leader of the herd:",
+"So if you want, rain-god,",
+"go ahead & rain.”",
+"The Buddha:",
+"“There are no cows, no young bulls,",
+"no cows in calf or breeding cows,",
+"no great bull, the leader of the herd7:",
+"So if you want, rain-god,",
+"go ahead & rain.”",
+"Dhaniya:",
+"“The stakes are dug-in, immovable.",
+"The new muñja-grass halters, well-woven,",
+"not even young bulls could break:",
+"So if you want, rain-god,",
+"go ahead & rain.”",
+"The Buddha:",
+"“Having broken my bonds",
+"like a great bull,",
+"like a great elephant",
+"tearing a rotting vine,8",
+"I never again",
+"will lie in the womb:",
+"So if you want, rain-god,",
+"go ahead & rain.”9",
+"The great cloud rained down",
+"straightaway,",
+"filling the lowlands & high.",
+"Hearing the rain-god pour down,",
+"Dhaniya said:",
+"“How great our gain",
+"that we’ve gazed",
+"on the Blessed One!",
+"We go to him,",
+"the One with Eyes,10",
+"for refuge.",
+"May you be our teacher, Great Sage.",
+"My wife & I are composed.",
+"Let’s follow the holy life",
+"under the One Well-Gone.",
+"Gone to the far shore",
+"of aging & death,",
+"let’s put an end",
+"to suffering & stress.”",
+"Māra:11",
+"“Those with children",
+"delight",
+"because of their children.",
+"Those with cattle",
+"delight",
+"because of their cows.",
+"A person’s delight",
+"comes from acquisitions,",
+"for a person with no acquisitions",
+"doesn’t delight.”",
+"The Buddha:",
+"“Those with children",
+"grieve",
+"precisely because of their children.",
+"Those with cattle",
+"grieve",
+"precisely because of their cows.",
+"A person’s grief",
+"comes from acquisitions,",
+"for a person with no acquisitions",
+"doesn’t grieve.”12",
+"vv.18–34"
+],
+"segments": [
+[
+"snp1.2:0.1",
+"Sutta Nipāta 1.2",
+"Anthology of Discourses 1.2"
+],
+[
+"snp1.2:0.2",
+"Dhaniyasutta",
+"The Wealthy Rancher"
+],
+[
+"snp1.2:1.1",
+"“Pakkodano duddhakhīrohamasmi,",
+"“I’ve boiled my rice and drawn my milk,”"
+],
+[
+"snp1.2:1.2",
+"(iti dhaniyo gopo)",
+"said Dhaniya the rancher,"
+],
+[
+"snp1.2:1.3",
+"Anutīre mahiyā samānavāso;",
+"“I stay with my family along the bank of the Mahī."
+],
+[
+"snp1.2:1.4",
+"Channā kuṭi āhito gini,",
+"My hut is roofed, my sacred fire kindled:"
+],
+[
+"snp1.2:1.5",
+"Atha ce patthayasī pavassa deva”.",
+"so rain forth, heavens, if you wish.”"
+],
+[
+"snp1.2:2.1",
+"“Akkodhano vigatakhilohamasmi,",
+"“I boil not with anger <j>and have drawn out hard-heartedness,”"
+],
+[
+"snp1.2:2.2",
+"(iti bhagavā)",
+"said the Buddha,"
+],
+[
+"snp1.2:2.3",
+"Anutīre mahiyekarattivāso;",
+"“I stay for one night along the bank of the Mahī."
+],
+[
+"snp1.2:2.4",
+"Vivaṭā kuṭi nibbuto gini,",
+"My hut is wide open, my fire is quenched:"
+],
+[
+"snp1.2:2.5",
+"Atha ce patthayasī pavassa deva”.",
+"so rain forth, heavens, if you wish.”"
+],
+[
+"snp1.2:3.1",
+"“Andhakamakasā na vijjare,",
+"“No gadflies or mosquitoes are found,”"
+],
+[
+"snp1.2:3.2",
+"(iti dhaniyo gopo)",
+"said Dhaniya,"
+],
+[
+"snp1.2:3.3",
+"Kacche rūḷhatiṇe caranti gāvo;",
+"“cows graze on the lush meadow grass."
+],
+[
+"snp1.2:3.4",
+"Vuṭṭhimpi saheyyumāgataṁ,",
+"They get by even when the rain comes:"
+],
+[
+"snp1.2:3.5",
+"Atha ce patthayasī pavassa deva”.",
+"so rain forth, heavens, if you wish.”"
+],
+[
+"snp1.2:4.1",
+"“Baddhāsi bhisī susaṅkhatā,",
+"“I bound a raft and prepared it well,”"
+],
+[
+"snp1.2:4.2",
+"(iti bhagavā)",
+"said the Buddha,"
+],
+[
+"snp1.2:4.3",
+"Tiṇṇo pāragato vineyya oghaṁ;",
+"“and with it I crossed over, went to the far shore, <j>and dispelled the flood."
+],
+[
+"snp1.2:4.4",
+"Attho bhisiyā na vijjati,",
+"Now I have no need for a raft:"
+],
+[
+"snp1.2:4.5",
+"Atha ce patthayasī pavassa deva”.",
+"so rain forth, heavens, if you wish.”"
+],
+[
+"snp1.2:5.1",
+"“Gopī mama assavā alolā,",
+"“My wife is obedient, not wanton,”"
+],
+[
+"snp1.2:5.2",
+"(iti dhaniyo gopo)",
+"said Dhaniya,"
+],
+[
+"snp1.2:5.3",
+"Dīgharattaṁ saṁvāsiyā manāpā;",
+"“long have we lived together happily."
+],
+[
+"snp1.2:5.4",
+"Tassā na suṇāmi kiñci pāpaṁ,",
+"I hear nothing bad about her:"
+],
+[
+"snp1.2:5.5",
+"Atha ce patthayasī pavassa deva”.",
+"so rain forth, heavens, if you wish.”"
+],
+[
+"snp1.2:6.1",
+"“Cittaṁ mama assavaṁ vimuttaṁ,",
+"“My mind is obedient and freed,”"
+],
+[
+"snp1.2:6.2",
+"(iti bhagavā)",
+"said the Buddha,"
+],
+[
+"snp1.2:6.3",
+"Dīgharattaṁ paribhāvitaṁ sudantaṁ;",
+"“long nurtured and well-tamed."
+],
+[
+"snp1.2:6.4",
+"Pāpaṁ pana me na vijjati,",
+"Nothing bad is found in me:"
+],
+[
+"snp1.2:6.5",
+"Atha ce patthayasī pavassa deva”.",
+"so rain forth, heavens, if you wish.”"
+],
+[
+"snp1.2:7.1",
+"“Attavetanabhatohamasmi,",
+"“I am self-employed,”"
+],
+[
+"snp1.2:7.2",
+"(iti dhaniyo gopo)",
+"said Dhaniya,"
+],
+[
+"snp1.2:7.3",
+"Puttā ca me samāniyā arogā;",
+"“and my healthy children likewise."
+],
+[
+"snp1.2:7.4",
+"Tesaṁ na suṇāmi kiñci pāpaṁ,",
+"I hear nothing bad about them:"
+],
+[
+"snp1.2:7.5",
+"Atha ce patthayasī pavassa deva”.",
+"so rain forth, heavens, if you wish.”"
+],
+[
+"snp1.2:8.1",
+"“Nāhaṁ bhatakosmi kassaci,",
+"“I am no one’s lackey,”"
+],
+[
+"snp1.2:8.2",
+"(iti bhagavā)",
+"said the Buddha,"
+],
+[
+"snp1.2:8.3",
+"Nibbiṭṭhena carāmi sabbaloke;",
+"“with what I have earned I wander the world."
+],
+[
+"snp1.2:8.4",
+"Attho bhatiyā na vijjati,",
+"I have no need for wages:"
+],
+[
+"snp1.2:8.5",
+"Atha ce patthayasī pavassa deva”.",
+"so rain forth, heavens, if you wish.”"
+],
+[
+"snp1.2:9.1",
+"“Atthi vasā atthi dhenupā,",
+"“I have heifers and sucklings,”"
+],
+[
+"snp1.2:9.2",
+"(iti dhaniyo gopo)",
+"said Dhaniya,"
+],
+[
+"snp1.2:9.3",
+"Godharaṇiyo paveṇiyopi atthi;",
+"“cows in calf and breeding cows."
+],
+[
+"snp1.2:9.4",
+"Usabhopi gavampatīdha atthi,",
+"I’ve also got a bull, captain of the herd here:"
+],
+[
+"snp1.2:9.5",
+"Atha ce patthayasī pavassa deva”.",
+"so rain forth, heavens, if you wish.”"
+],
+[
+"snp1.2:10.1",
+"“Natthi vasā natthi dhenupā,",
+"“I have no heifers or sucklings,”"
+],
+[
+"snp1.2:10.2",
+"(iti bhagavā)",
+"said the Buddha,"
+],
+[
+"snp1.2:10.3",
+"Godharaṇiyo paveṇiyopi natthi;",
+"“no cows in calf or breeding cows."
+],
+[
+"snp1.2:10.4",
+"Usabhopi gavampatīdha natthi,",
+"I haven’t got a bull, captain of the herd here:"
+],
+[
+"snp1.2:10.5",
+"Atha ce patthayasī pavassa deva”.",
+"so rain forth, heavens, if you wish.”"
+],
+[
+"snp1.2:11.1",
+"“Khilā nikhātā asampavedhī,",
+"“The stakes are driven in, unshakable,”"
+],
+[
+"snp1.2:11.2",
+"(iti dhaniyo gopo)",
+"said Dhaniya,"
+],
+[
+"snp1.2:11.3",
+"Dāmā muñjamayā navā susaṇṭhānā;",
+"“The grass halters are new and well-woven,"
+],
+[
+"snp1.2:11.4",
+"Na hi sakkhinti dhenupāpi chettuṁ,",
+"not even the sucklings can break them:"
+],
+[
+"snp1.2:11.5",
+"Atha ce patthayasī pavassa deva”.",
+"so rain forth, heavens, if you wish.”"
+],
+[
+"snp1.2:12.1",
+"“Usabhoriva chetva bandhanāni,",
+"“Like a bull I broke the bonds,”"
+],
+[
+"snp1.2:12.2",
+"(iti bhagavā)",
+"said the Buddha,"
+],
+[
+"snp1.2:12.3",
+"Nāgo pūtilataṁva dālayitvā;",
+"“like an elephant I snapped the vine."
+],
+[
+"snp1.2:12.4",
+"Nāhaṁ punupessaṁ gabbhaseyyaṁ,",
+"I will never lie in a womb again:"
+],
+[
+"snp1.2:12.5",
+"Atha ce patthayasī pavassa deva”.",
+"so rain forth, heavens, if you wish.”"
+],
+[
+"snp1.2:13.1",
+"Ninnañca thalañca pūrayanto,",
+"Right then a vast cloud rained forth,"
+],
+[
+"snp1.2:13.2",
+"Mahāmegho pavassi tāvadeva;",
+"soaking the uplands and valleys."
+],
+[
+"snp1.2:13.3",
+"Sutvā devassa vassato,",
+"Hearing the heavens rain down,"
+],
+[
+"snp1.2:13.4",
+"Imamatthaṁ dhaniyo abhāsatha.",
+"Dhaniya said this:"
+],
+[
+"snp1.2:14.1",
+"“Lābhā vata no anappakā,",
+"“It is no small gain for us"
+],
+[
+"snp1.2:14.2",
+"Ye mayaṁ bhagavantaṁ addasāma;",
+"that we have seen the Buddha."
+],
+[
+"snp1.2:14.3",
+"Saraṇaṁ taṁ upema cakkhuma,",
+"We come to you for refuge, Clear-eyed One."
+],
+[
+"snp1.2:14.4",
+"Satthā no hohi tuvaṁ mahāmuni.",
+"O great sage, please be our Teacher."
+],
+[
+"snp1.2:15.1",
+"Gopī ca ahañca assavā,",
+"My wife and I, obedient,"
+],
+[
+"snp1.2:15.2",
+"Brahmacariyaṁ sugate carāmase;",
+"shall lead the spiritual life under the Holy One."
+],
+[
+"snp1.2:15.3",
+"Jātimaraṇassa pāragū,",
+"Gone beyond birth and death,"
+],
+[
+"snp1.2:15.4",
+"Dukkhassantakarā bhavāmase”.",
+"we shall make an end of suffering.”"
+],
+[
+"snp1.2:16.1",
+"“Nandati puttehi puttimā,",
+"“Children bring you delight!”"
+],
+[
+"snp1.2:16.2",
+"(iti māro pāpimā)",
+"said Māra the Wicked,"
+],
+[
+"snp1.2:16.3",
+"Gomā gohi tatheva nandati;",
+"“Cattle also bring you delight!"
+],
+[
+"snp1.2:16.4",
+"Upadhī hi narassa nandanā,",
+"For attachments are a man’s delight;"
+],
+[
+"snp1.2:16.5",
+"Na hi so nandati yo nirūpadhi”.",
+"without attachments there’s no delight.”"
+],
+[
+"snp1.2:17.1",
+"“Socati puttehi puttimā,",
+"“Your children bring you sorrow,”"
+],
+[
+"snp1.2:17.2",
+"(iti bhagavā)",
+"said the Buddha,"
+],
+[
+"snp1.2:17.3",
+"Gomā gohi tatheva socati;",
+"“Your cattle also bring you sorrow."
+],
+[
+"snp1.2:17.4",
+"Upadhī hi narassa socanā,",
+"For attachments are a man’s sorrow;"
+],
+[
+"snp1.2:17.5",
+"Na hi so socati yo nirūpadhī”ti.",
+"without attachments there are no sorrows.”"
+],
+[
+"snp1.2:17.6",
+"Dhaniyasuttaṁ dutiyaṁ.",
+""
+]
+]
+}

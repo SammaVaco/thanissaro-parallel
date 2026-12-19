@@ -1,0 +1,678 @@
+{
+"uid": "snp1.6",
+"src": "KN__StNp__StNp1_6.html",
+"title": "1:6 Decline",
+"thanissaro": [
+"I have heard that at one time the Blessed One was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Then a certain deva, in the far extreme of the night, her extreme radiance lighting up the entirety of Jeta’s Grove, went to the Blessed One. On arrival, having bowed down to him, she stood to one side. As she was standing there, she addressed him with a verse:",
+"About the man in decline",
+"we ask Gotama,",
+"having come to question the Blessed One:",
+"What is the way leading to decline?",
+"The Buddha:",
+"Easily known is the one of good prospects;",
+"easily known,1 the one in decline.",
+"The one of good prospects",
+"loves the Dhamma,",
+"the one in decline",
+"detests it.",
+"The deva:",
+"We know, indeed, that that is so.",
+"That’s the first one in decline.",
+"May the Blessed One tell the second:",
+"What is the way leading to decline?",
+"The Buddha:",
+"The wicked are dear to him,",
+"the good he doesn’t hold dear.",
+"He approves of the ideas of the wicked:",
+"That is the way leading to decline.",
+"The deva:",
+"We know, indeed, that that is so.",
+"That’s the second one in decline.",
+"May the Blessed One tell the third:",
+"What is the way leading to decline?",
+"The Buddha:",
+"Prone to sleep, prone to company,",
+"the man with no initiative,",
+"lazy & known for his anger:",
+"That is the way leading to decline.",
+"The deva:",
+"We know, indeed, that that is so.",
+"That’s the third one in decline.",
+"May the Blessed One tell the fourth:",
+"What is the way leading to decline?",
+"The Buddha:",
+"Though capable, one doesn’t support",
+"one’s mother or father",
+"—old, their youth over & done:",
+"That is the way leading to decline.",
+"The deva:",
+"We know, indeed, that that is so.",
+"That’s the fourth one in decline.",
+"May the Blessed One tell the fifth:",
+"What is the way leading to decline?",
+"The Buddha:",
+"Whoever deceives with a lie",
+"a brahman, contemplative,",
+"or other mendicant:",
+"That is the way leading to decline.",
+"The deva:",
+"We know, indeed, that that is so.",
+"That’s the fifth one in decline.",
+"May the Blessed One tell the sixth:",
+"What is the way leading to decline?",
+"The Buddha:",
+"The man of great wealth,",
+"with gold & food,",
+"enjoys his luxuries alone:",
+"That is the way leading to decline.",
+"The deva:",
+"We know, indeed, that that is so.",
+"That’s the sixth one in decline.",
+"May the Blessed One tell the seventh:",
+"What is the way leading to decline?",
+"The Buddha:",
+"The man proud of his birth,",
+"proud of his wealth,",
+"proud of his clan,",
+"despises his own relatives:",
+"That is the way leading to decline.",
+"The deva:",
+"We know, indeed, that that is so.",
+"That’s the seventh one in decline.",
+"May the Blessed One tell the eighth:",
+"What is the way leading to decline?",
+"The Buddha:",
+"The man debauched with women,",
+"debauched in drink,",
+"debauched in gambling,",
+"squanders his earnings:",
+"That is the way leading to decline.",
+"The deva:",
+"We know, indeed, that that is so.",
+"That’s the eighth one in decline.",
+"May the Blessed One tell the ninth:",
+"What is the way leading to decline?",
+"The Buddha:",
+"One uncontent with his own wives,",
+"misbehaves with prostitutes",
+"& the wives of others2:",
+"That is the way leading to decline.",
+"The deva:",
+"We know, indeed, that that is so.",
+"That’s the ninth one in decline.",
+"May the Blessed One tell the tenth:",
+"What is the way leading to decline?",
+"The Buddha:",
+"His youth past,",
+"a man takes a young woman",
+"with timbara-fruit breasts,",
+"and, jealous of her, doesn’t sleep:",
+"That is the way leading to decline.",
+"The deva:",
+"We know, indeed, that that is so.",
+"That’s the tenth one in decline.",
+"May the Blessed One tell the eleventh:",
+"What is the way leading to decline?",
+"The Buddha:",
+"To place in authority",
+"a woman given to drink & squandering",
+"or a man of that sort:",
+"That is the way leading to decline.",
+"The deva:",
+"We know, indeed, that that is so.",
+"That’s the eleventh one in decline.",
+"May the Blessed One tell the twelfth:",
+"What is the way leading to decline?",
+"The Buddha:",
+"One of meager means",
+"but great craving,",
+"born into a noble family,",
+"who aspires to kingship:",
+"That is the way leading to decline.",
+"Contemplating",
+"these ones in decline",
+"in the world,",
+"the wise one,",
+"consummate in noble view,",
+"heads to a world",
+"auspicious.",
+"vv. 91–115"
+],
+"segments": [
+[
+"snp1.6:0.1",
+"Sutta Nipāta 1.6",
+"Anthology of Discourses 1.6"
+],
+[
+"snp1.6:0.2",
+"Parābhavasutta",
+"Downfalls"
+],
+[
+"snp1.6:1.1",
+"Evaṁ me sutaṁ—",
+"So I have heard."
+],
+[
+"snp1.6:1.2",
+"ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.",
+"At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery."
+],
+[
+"snp1.6:1.3",
+"Atha kho aññatarā devatā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṁ jetavanaṁ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi.",
+"Then, late at night, a glorious deity, lighting up the entire Jeta’s Grove, went up to the Buddha, bowed, and stood to one side."
+],
+[
+"snp1.6:1.4",
+"Ekamantaṁ ṭhitā kho sā devatā bhagavantaṁ gāthāya ajjhabhāsi:",
+"Standing to one side, that deity addressed the Buddha in verse:"
+],
+[
+"snp1.6:2.1",
+"“Parābhavantaṁ purisaṁ,",
+"“We ask Gotama"
+],
+[
+"snp1.6:2.2",
+"mayaṁ pucchāma gotama;",
+"about a man’s downfall."
+],
+[
+"snp1.6:2.3",
+"Bhavantaṁ puṭṭhumāgamma,",
+"We have come to ask you, sir:"
+],
+[
+"snp1.6:2.4",
+"kiṁ parābhavato mukhaṁ”.",
+"what leads to downfall?”"
+],
+[
+"snp1.6:3.1",
+"“Suvijāno bhavaṁ hoti,",
+"“It’s easy to understand success,"
+],
+[
+"snp1.6:3.2",
+"suvijāno parābhavo;",
+"understanding downfall is just as easy."
+],
+[
+"snp1.6:3.3",
+"Dhammakāmo bhavaṁ hoti,",
+"One who loves the teaching succeeds,"
+],
+[
+"snp1.6:3.4",
+"dhammadessī parābhavo”.",
+"but a hater of the teaching meets their downfall.”"
+],
+[
+"snp1.6:4.1",
+"“Iti hetaṁ vijānāma,",
+"“We understand what you’re saying,"
+],
+[
+"snp1.6:4.2",
+"paṭhamo so parābhavo;",
+"this is the first downfall."
+],
+[
+"snp1.6:4.3",
+"Dutiyaṁ bhagavā brūhi,",
+"Tell us the second, Blessed One:"
+],
+[
+"snp1.6:4.4",
+"kiṁ parābhavato mukhaṁ”.",
+"what leads to downfall?”"
+],
+[
+"snp1.6:5.1",
+"“Asantassa piyā honti,",
+"“The bad are dear to him,"
+],
+[
+"snp1.6:5.2",
+"sante na kurute piyaṁ;",
+"he has no love for the good."
+],
+[
+"snp1.6:5.3",
+"Asataṁ dhammaṁ roceti,",
+"He believes the teaching of the bad;"
+],
+[
+"snp1.6:5.4",
+"taṁ parābhavato mukhaṁ”.",
+"and that leads to his downfall.”"
+],
+[
+"snp1.6:6.1",
+"“Iti hetaṁ vijānāma,",
+"“We understand what you’re saying,"
+],
+[
+"snp1.6:6.2",
+"dutiyo so parābhavo;",
+"this is the second downfall."
+],
+[
+"snp1.6:6.3",
+"Tatiyaṁ bhagavā brūhi,",
+"Tell us the third, Blessed One:"
+],
+[
+"snp1.6:6.4",
+"kiṁ parābhavato mukhaṁ”.",
+"what leads to downfall?”"
+],
+[
+"snp1.6:7.1",
+"“Niddāsīlī sabhāsīlī,",
+"“Fond of sleep, fond of company,"
+],
+[
+"snp1.6:7.2",
+"anuṭṭhātā ca yo naro;",
+"a man who does no work;"
+],
+[
+"snp1.6:7.3",
+"Alaso kodhapaññāṇo,",
+"he’s lazy, marked by anger,"
+],
+[
+"snp1.6:7.4",
+"taṁ parābhavato mukhaṁ”.",
+"and that leads to his downfall.”"
+],
+[
+"snp1.6:8.1",
+"“Iti hetaṁ vijānāma,",
+"“We understand what you’re saying,"
+],
+[
+"snp1.6:8.2",
+"tatiyo so parābhavo;",
+"this is the third downfall."
+],
+[
+"snp1.6:8.3",
+"Catutthaṁ bhagavā brūhi,",
+"Tell us the fourth, Blessed One:"
+],
+[
+"snp1.6:8.4",
+"kiṁ parābhavato mukhaṁ”.",
+"what leads to downfall?”"
+],
+[
+"snp1.6:9.1",
+"“Yo mātaraṁ pitaraṁ vā,",
+"“Though able, he does not look after"
+],
+[
+"snp1.6:9.2",
+"jiṇṇakaṁ gatayobbanaṁ;",
+"his mother and father"
+],
+[
+"snp1.6:9.3",
+"Pahu santo na bharati,",
+"when elderly, past their prime,"
+],
+[
+"snp1.6:9.4",
+"taṁ parābhavato mukhaṁ”.",
+"and that leads to his downfall.”"
+],
+[
+"snp1.6:10.1",
+"“Iti hetaṁ vijānāma,",
+"“We understand what you’re saying,"
+],
+[
+"snp1.6:10.2",
+"catuttho so parābhavo;",
+"this is the fourth downfall."
+],
+[
+"snp1.6:10.3",
+"Pañcamaṁ bhagavā brūhi,",
+"Tell us the fifth, Blessed One:"
+],
+[
+"snp1.6:10.4",
+"kiṁ parābhavato mukhaṁ”.",
+"what leads to downfall?”"
+],
+[
+"snp1.6:11.1",
+"“Yo brāhmaṇaṁ samaṇaṁ vā,",
+"“He deceives with lies"
+],
+[
+"snp1.6:11.2",
+"Aññaṁ vāpi vanibbakaṁ;",
+"ascetics and brahmins"
+],
+[
+"snp1.6:11.3",
+"Musāvādena vañceti,",
+"and other supplicants,"
+],
+[
+"snp1.6:11.4",
+"Taṁ parābhavato mukhaṁ”.",
+"and that leads to his downfall.”"
+],
+[
+"snp1.6:12.1",
+"“Iti hetaṁ vijānāma,",
+"“We understand what you’re saying,"
+],
+[
+"snp1.6:12.2",
+"Pañcamo so parābhavo;",
+"this is the fifth downfall."
+],
+[
+"snp1.6:12.3",
+"Chaṭṭhamaṁ bhagavā brūhi,",
+"Tell us the sixth, Blessed One:"
+],
+[
+"snp1.6:12.4",
+"Kiṁ parābhavato mukhaṁ”.",
+"what leads to downfall?”"
+],
+[
+"snp1.6:13.1",
+"“Pahūtavitto puriso,",
+"“A man with plenty of wealth,"
+],
+[
+"snp1.6:13.2",
+"Sahirañño sabhojano;",
+"including gold coin and food,"
+],
+[
+"snp1.6:13.3",
+"Eko bhuñjati sādūni,",
+"eats delicacies alone,"
+],
+[
+"snp1.6:13.4",
+"Taṁ parābhavato mukhaṁ”.",
+"and that leads to his downfall.”"
+],
+[
+"snp1.6:14.1",
+"“Iti hetaṁ vijānāma,",
+"“We understand what you’re saying,"
+],
+[
+"snp1.6:14.2",
+"Chaṭṭhamo so parābhavo;",
+"this is the sixth downfall."
+],
+[
+"snp1.6:14.3",
+"Sattamaṁ bhagavā brūhi,",
+"Tell us the seventh, Blessed One:"
+],
+[
+"snp1.6:14.4",
+"Kiṁ parābhavato mukhaṁ”.",
+"what leads to downfall?”"
+],
+[
+"snp1.6:15.1",
+"“Jātitthaddho dhanatthaddho,",
+"“Vain of birth, wealth,"
+],
+[
+"snp1.6:15.2",
+"Gottatthaddho ca yo naro;",
+"and clan, a man"
+],
+[
+"snp1.6:15.3",
+"Saññātiṁ atimaññeti,",
+"looks down on his own family,"
+],
+[
+"snp1.6:15.4",
+"Taṁ parābhavato mukhaṁ”.",
+"and that leads to his downfall.”"
+],
+[
+"snp1.6:16.1",
+"“Iti hetaṁ vijānāma,",
+"“We understand what you’re saying,"
+],
+[
+"snp1.6:16.2",
+"Sattamo so parābhavo;",
+"this is the seventh downfall."
+],
+[
+"snp1.6:16.3",
+"Aṭṭhamaṁ bhagavā brūhi,",
+"Tell us the eighth, Blessed One:"
+],
+[
+"snp1.6:16.4",
+"Kiṁ parābhavato mukhaṁ”.",
+"what leads to downfall?”"
+],
+[
+"snp1.6:17.1",
+"“Itthidhutto surādhutto,",
+"“In womanizing, drinking,"
+],
+[
+"snp1.6:17.2",
+"Akkhadhutto ca yo naro;",
+"and gambling, a man"
+],
+[
+"snp1.6:17.3",
+"Laddhaṁ laddhaṁ vināseti,",
+"wastes all that he has earned,"
+],
+[
+"snp1.6:17.4",
+"Taṁ parābhavato mukhaṁ”.",
+"and that leads to his downfall.”"
+],
+[
+"snp1.6:18.1",
+"“Iti hetaṁ vijānāma,",
+"“We understand what you’re saying,"
+],
+[
+"snp1.6:18.2",
+"Aṭṭhamo so parābhavo;",
+"this is the eighth downfall."
+],
+[
+"snp1.6:18.3",
+"Navamaṁ bhagavā brūhi,",
+"Tell us the ninth, Blessed One:"
+],
+[
+"snp1.6:18.4",
+"Kiṁ parābhavato mukhaṁ”.",
+"what leads to downfall?”"
+],
+[
+"snp1.6:19.1",
+"“Sehi dārehi asantuṭṭho,",
+"“Not content with his own partners,"
+],
+[
+"snp1.6:19.2",
+"Vesiyāsu padussati;",
+"he debauches himself with prostitutes,"
+],
+[
+"snp1.6:19.3",
+"Dussati paradāresu,",
+"and with others’ partners,"
+],
+[
+"snp1.6:19.4",
+"Taṁ parābhavato mukhaṁ”.",
+"and that leads to his downfall.”"
+],
+[
+"snp1.6:20.1",
+"“Iti hetaṁ vijānāma,",
+"“We understand what you’re saying,"
+],
+[
+"snp1.6:20.2",
+"Navamo so parābhavo;",
+"this is the ninth downfall."
+],
+[
+"snp1.6:20.3",
+"Dasamaṁ bhagavā brūhi,",
+"Tell us the tenth, Blessed One:"
+],
+[
+"snp1.6:20.4",
+"Kiṁ parābhavato mukhaṁ”.",
+"what leads to downfall?”"
+],
+[
+"snp1.6:21.1",
+"“Atītayobbano poso,",
+"“A man well past his prime"
+],
+[
+"snp1.6:21.2",
+"Āneti timbarutthaniṁ;",
+"marries a girl with budding breasts;"
+],
+[
+"snp1.6:21.3",
+"Tassā issā na supati,",
+"he cannot sleep for jealousy,"
+],
+[
+"snp1.6:21.4",
+"Taṁ parābhavato mukhaṁ”.",
+"and that leads to his downfall.”"
+],
+[
+"snp1.6:22.1",
+"“Iti hetaṁ vijānāma,",
+"“We understand what you’re saying,"
+],
+[
+"snp1.6:22.2",
+"Dasamo so parābhavo;",
+"this is the tenth downfall."
+],
+[
+"snp1.6:22.3",
+"Ekādasamaṁ bhagavā brūhi,",
+"Tell us the eleventh, Blessed One:"
+],
+[
+"snp1.6:22.4",
+"Kiṁ parābhavato mukhaṁ”.",
+"what leads to downfall?”"
+],
+[
+"snp1.6:23.1",
+"“Itthiṁ soṇḍiṁ vikiraṇiṁ,",
+"“He places in authority"
+],
+[
+"snp1.6:23.2",
+"Purisaṁ vāpi tādisaṁ;",
+"a woman or a man"
+],
+[
+"snp1.6:23.3",
+"Issariyasmiṁ ṭhapeti,",
+"who’s a drunkard and a wastrel,"
+],
+[
+"snp1.6:23.4",
+"Taṁ parābhavato mukhaṁ”.",
+"and that leads to his downfall.”"
+],
+[
+"snp1.6:24.1",
+"“Iti hetaṁ vijānāma,",
+"“We understand what you’re saying,"
+],
+[
+"snp1.6:24.2",
+"Ekādasamo so parābhavo;",
+"this is the eleventh downfall."
+],
+[
+"snp1.6:24.3",
+"Dvādasamaṁ bhagavā brūhi,",
+"Tell us the twelfth, Blessed One:"
+],
+[
+"snp1.6:24.4",
+"Kiṁ parābhavato mukhaṁ”.",
+"what leads to downfall?”"
+],
+[
+"snp1.6:25.1",
+"“Appabhogo mahātaṇho,",
+"“A man of little wealth and strong craving,"
+],
+[
+"snp1.6:25.2",
+"Khattiye jāyate kule;",
+"born into an aristocratic family,"
+],
+[
+"snp1.6:25.3",
+"So ca rajjaṁ patthayati,",
+"sets his sights on kingship,"
+],
+[
+"snp1.6:25.4",
+"Taṁ parābhavato mukhaṁ.",
+"and that leads to his downfall."
+],
+[
+"snp1.6:26.1",
+"Ete parābhave loke,",
+"Seeing these downfalls in the world,"
+],
+[
+"snp1.6:26.2",
+"Paṇḍito samavekkhiya;",
+"an astute and noble person,"
+],
+[
+"snp1.6:26.3",
+"Ariyo dassanasampanno,",
+"accomplished in vision,"
+],
+[
+"snp1.6:26.4",
+"Sa lokaṁ bhajate sivan”ti.",
+"will enjoy a world of grace.”"
+],
+[
+"snp1.6:26.5",
+"Parābhavasuttaṁ chaṭṭhaṁ.",
+""
+]
+]
+}

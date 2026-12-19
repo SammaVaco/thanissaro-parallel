@@ -1,0 +1,671 @@
+{
+"uid": "snp3.2",
+"src": "KN__StNp__StNp3_2.html",
+"title": "3:2 Exertion",
+"thanissaro": [
+"To me—",
+"my mind resolute in exertion",
+"near the river Nerañjarā,",
+"making a great effort,",
+"doing jhāna",
+"to attain rest from the yoke—",
+"Nāmuci1 came,",
+"speaking words of compassion:",
+"“You are ashen, thin.",
+"Death is in",
+"your presence.",
+"Death",
+"has 1,000 parts of you.",
+"Only one part",
+"is your life.",
+"Live, good sir!",
+"Life is better.",
+"Alive,",
+"you can do",
+"acts of merit.",
+"Your living the holy life",
+"and performing the fire sacrifice",
+"will heap up much merit.",
+"What use is exertion to you?",
+"Hard to follow",
+"—the path of exertion—",
+"hard to do, hard",
+"to sustain.”",
+"Saying these verses,",
+"Māra stood in the Awakened One’s presence.",
+"And to that Māra, speaking thus,",
+"the Blessed One",
+"said this:",
+"“Kinsman of the heedless,",
+"Evil One,",
+"come here for whatever purpose:",
+"I haven’t, for merit,",
+"even the least bit of need.",
+"Those who have need of merit:",
+"Those are the ones",
+"Māra’s fit to address.",
+"In me are",
+"conviction",
+"austerity,",
+"persistence,",
+"discernment.",
+"Why, when my mind is resolute,",
+"do you petition me",
+"to live?",
+"This wind could burn up",
+"even river currents.",
+"Why, when my mind is resolute,",
+"shouldn’t my blood dry away?",
+"As my blood dries up,",
+"gall & phlegm dry up,",
+"as muscles waste away,",
+"the mind grows clearer;",
+"mindfulness, discernment,",
+"concentration stand",
+"more firm.",
+"Staying in this way,",
+"attaining the ultimate feeling,2",
+"the mind has no interest",
+"in sensuality.",
+"See:",
+"a being’s",
+"purity!",
+"Sensual passions are your first army.",
+"Your second is called Discontent.",
+"Your third is Hunger & Thirst.",
+"Your fourth is called Craving.",
+"Fifth is Sloth & Torpor.",
+"Sixth is called Cowardice.",
+"Your seventh is Uncertainty.",
+"Hypocrisy & Stubbornness, your eighth.",
+"Gains, Offerings, Fame, & Status",
+"wrongly gained,",
+"and whoever would praise self",
+"& disparage others:",
+"That, Nāmuci, is your army,",
+"the Dark One’s commando force.",
+"A coward can’t defeat it,",
+"but one having defeated it",
+"gains bliss.",
+"Do I carry muñja grass?3",
+"I spit on my life.",
+"Death in battle would be better for me",
+"than that I, defeated,",
+"survive.4",
+"Sinking here, they don’t appear,",
+"some brahmans & contemplatives.",
+"They don’t know the path",
+"by which those with good practices",
+"go.",
+"Seeing the bannered force",
+"on all sides—",
+"the troops, Māra",
+"along with his mount—",
+"I go into battle.",
+"May they not budge me",
+"from",
+"my spot.",
+"That army of yours,",
+"that the world with its devas",
+"can’t overcome,",
+"I will smash with discernment—",
+"as an unfired pot with a stone.",
+"Making my resolve mastered,",
+"mindfulness well-established,",
+"I will go about, from kingdom to kingdom,",
+"training many disciples.",
+"They—heedful, resolute in mind,",
+"doing my bidding—",
+"despite your wishes, will go",
+"where, having gone,",
+"there’s no grief.”",
+"Māra:",
+"“For seven years, I’ve dogged",
+"the Blessed One’s steps,",
+"but haven’t gained an opening",
+"in the One Self-Awakened",
+"& glorious.",
+"A crow circled a stone",
+"the color of fat",
+"—’Maybe I’ve found",
+"something tender here.",
+"Maybe there’s something delicious’—",
+"but not getting anything delicious there,",
+"the crow went away.",
+"Like the crow attacking the rock,",
+"I weary myself with Gotama.”",
+"As he was overcome with sorrow,",
+"his lute fell from under his arm.",
+"Then he, the despondent spirit,",
+"right there",
+"disappeared.",
+"vv. 425–449"
+],
+"segments": [
+[
+"snp3.2:0.1",
+"Sutta Nipāta 3.2",
+"Anthology of Discourses 3.2"
+],
+[
+"snp3.2:0.2",
+"Padhānasutta",
+"Striving"
+],
+[
+"snp3.2:1.1",
+"“Taṁ maṁ padhānapahitattaṁ,",
+"“During my time of resolute striving"
+],
+[
+"snp3.2:1.2",
+"nadiṁ nerañjaraṁ pati;",
+"back on the bank of the Nerañjara River,"
+],
+[
+"snp3.2:1.3",
+"Viparakkamma jhāyantaṁ,",
+"I was meditating very hard"
+],
+[
+"snp3.2:1.4",
+"yogakkhemassa pattiyā.",
+"for the sake of sanctuary from the yoke."
+],
+[
+"snp3.2:2.1",
+"Namucī karuṇaṁ vācaṁ,",
+"Namucī approached,"
+],
+[
+"snp3.2:2.2",
+"bhāsamāno upāgami;",
+"speaking words of kindness:"
+],
+[
+"snp3.2:2.3",
+"‘Kiso tvamasi dubbaṇṇo,",
+"‘You’re thin, discolored,"
+],
+[
+"snp3.2:2.4",
+"santike maraṇaṁ tava.",
+"on the verge of death."
+],
+[
+"snp3.2:3.1",
+"Sahassabhāgo maraṇassa,",
+"Death has a thousand parts of you,"
+],
+[
+"snp3.2:3.2",
+"ekaṁso tava jīvitaṁ;",
+"one fraction is left to life."
+],
+[
+"snp3.2:3.3",
+"Jīva bho jīvitaṁ seyyo,",
+"Live, worthy sir! Life is better!"
+],
+[
+"snp3.2:3.4",
+"jīvaṁ puññāni kāhasi.",
+"Living, you can make merits."
+],
+[
+"snp3.2:4.1",
+"Carato ca te brahmacariyaṁ,",
+"While leading the spiritual life"
+],
+[
+"snp3.2:4.2",
+"Aggihuttañca jūhato;",
+"and serving the sacred flame,"
+],
+[
+"snp3.2:4.3",
+"Pahūtaṁ cīyate puññaṁ,",
+"you can pile up abundant merit—"
+],
+[
+"snp3.2:4.4",
+"Kiṁ padhānena kāhasi.",
+"so what will striving do for you?"
+],
+[
+"snp3.2:5.1",
+"Duggo maggo padhānāya,",
+"Hard to walk is the path of striving,"
+],
+[
+"snp3.2:5.2",
+"dukkaro durabhisambhavo’”;",
+"hard to do, a hard challenge to win.’”"
+],
+[
+"snp3.2:5.3",
+"Imā gāthā bhaṇaṁ māro,",
+"These are the verses Māra spoke"
+],
+[
+"snp3.2:5.4",
+"aṭṭhā buddhassa santike.",
+"as he stood beside the Buddha."
+],
+[
+"snp3.2:6.1",
+"Taṁ tathāvādinaṁ māraṁ,",
+"When Māra had spoken in this way,"
+],
+[
+"snp3.2:6.2",
+"bhagavā etadabravi;",
+"the Buddha said this:"
+],
+[
+"snp3.2:6.3",
+"“Pamattabandhu pāpima,",
+"“O Wicked One, kinsman of the negligent,"
+],
+[
+"snp3.2:6.4",
+"yenatthena idhāgato.",
+"you’re here for your own purpose."
+],
+[
+"snp3.2:7.1",
+"Aṇumattopi puññena,",
+"I have no need for"
+],
+[
+"snp3.2:7.2",
+"Attho mayhaṁ na vijjati;",
+"the slightest bit of merit."
+],
+[
+"snp3.2:7.3",
+"Yesañca attho puññena,",
+"Those with need for merit"
+],
+[
+"snp3.2:7.4",
+"Te māro vattumarahati.",
+"are fit for Māra to address."
+],
+[
+"snp3.2:8.1",
+"Atthi saddhā tathā viriyaṁ,",
+"I have faith and energy too,"
+],
+[
+"snp3.2:8.2",
+"paññā ca mama vijjati;",
+"and wisdom is found in me."
+],
+[
+"snp3.2:8.3",
+"Evaṁ maṁ pahitattampi,",
+"When I am so resolute,"
+],
+[
+"snp3.2:8.4",
+"kiṁ jīvamanupucchasi.",
+"why do you beg me to live?"
+],
+[
+"snp3.2:9.1",
+"Nadīnamapi sotāni,",
+"The rivers and streams"
+],
+[
+"snp3.2:9.2",
+"ayaṁ vāto visosaye;",
+"might be dried by the wind,"
+],
+[
+"snp3.2:9.3",
+"Kiñca me pahitattassa,",
+"so why, when I am resolute,"
+],
+[
+"snp3.2:9.4",
+"lohitaṁ nupasussaye.",
+"should it not dry up my blood?"
+],
+[
+"snp3.2:10.1",
+"Lohite sussamānamhi,",
+"And while the blood is drying up,"
+],
+[
+"snp3.2:10.2",
+"Pittaṁ semhañca sussati;",
+"the bile and phlegm dry too."
+],
+[
+"snp3.2:10.3",
+"Maṁsesu khīyamānesu,",
+"And as my muscles waste away,"
+],
+[
+"snp3.2:10.4",
+"Bhiyyo cittaṁ pasīdati;",
+"my mind grows more serene."
+],
+[
+"snp3.2:10.5",
+"Bhiyyo sati ca paññā ca,",
+"And all the stronger grow mindfulness"
+],
+[
+"snp3.2:10.6",
+"Samādhi mama tiṭṭhati.",
+"and wisdom and immersion."
+],
+[
+"snp3.2:11.1",
+"Tassa mevaṁ viharato,",
+"As I meditate like this,"
+],
+[
+"snp3.2:11.2",
+"Pattassuttamavedanaṁ;",
+"having attained the supreme feeling,"
+],
+[
+"snp3.2:11.3",
+"Kāmesu nāpekkhate cittaṁ,",
+"my mind has no interest in sensual pleasures:"
+],
+[
+"snp3.2:11.4",
+"Passa sattassa suddhataṁ.",
+"behold a being’s purity!"
+],
+[
+"snp3.2:12.1",
+"Kāmā te paṭhamā senā,",
+"Sensual pleasures are your first army,"
+],
+[
+"snp3.2:12.2",
+"Dutiyā arati vuccati;",
+"the second is called discontent,"
+],
+[
+"snp3.2:12.3",
+"Tatiyā khuppipāsā te,",
+"hunger and thirst are the third,"
+],
+[
+"snp3.2:12.4",
+"Catutthī taṇhā pavuccati.",
+"and the fourth is said to be craving."
+],
+[
+"snp3.2:13.1",
+"Pañcamaṁ thinamiddhaṁ te,",
+"Your fifth is dullness and drowsiness,"
+],
+[
+"snp3.2:13.2",
+"Chaṭṭhā bhīrū pavuccati;",
+"the sixth is said to be cowardice,"
+],
+[
+"snp3.2:13.3",
+"Sattamī vicikicchā te,",
+"your seventh is doubt,"
+],
+[
+"snp3.2:13.4",
+"Makkho thambho te aṭṭhamo.",
+"contempt and obstinacy are your eighth."
+],
+[
+"snp3.2:14.1",
+"Lābho siloko sakkāro,",
+"Profit, praise, and honor,"
+],
+[
+"snp3.2:14.2",
+"Micchāladdho ca yo yaso;",
+"and misbegotten fame;"
+],
+[
+"snp3.2:14.3",
+"Yo cattānaṁ samukkaṁse,",
+"the extolling of oneself"
+],
+[
+"snp3.2:14.4",
+"Pare ca avajānati.",
+"while scorning others."
+],
+[
+"snp3.2:15.1",
+"Esā namuci te senā,",
+"This is your army, Namucī,"
+],
+[
+"snp3.2:15.2",
+"Kaṇhassābhippahārinī;",
+"the strike force of the Dark One."
+],
+[
+"snp3.2:15.3",
+"Na naṁ asūro jināti,",
+"Only a hero can defeat it,"
+],
+[
+"snp3.2:15.4",
+"Jetvā ca labhate sukhaṁ.",
+"but in victory there lies bliss."
+],
+[
+"snp3.2:16.1",
+"Esa muñjaṁ parihare,",
+"Let me gird myself—"
+],
+[
+"snp3.2:16.2",
+"Dhiratthu mama jīvitaṁ;",
+"curse my life!"
+],
+[
+"snp3.2:16.3",
+"Saṅgāme me mataṁ seyyo,",
+"I’d rather die in battle"
+],
+[
+"snp3.2:16.4",
+"Yañce jīve parājito.",
+"than live on in defeat."
+],
+[
+"snp3.2:17.1",
+"Pagāḷhettha na dissanti,",
+"Here some ascetics and brahmins"
+],
+[
+"snp3.2:17.2",
+"Eke samaṇabrāhmaṇā;",
+"are swallowed up, not to be seen again."
+],
+[
+"snp3.2:17.3",
+"Tañca maggaṁ na jānanti,",
+"And they do not know the path"
+],
+[
+"snp3.2:17.4",
+"Yena gacchanti subbatā.",
+"traveled by those true to their vows."
+],
+[
+"snp3.2:18.1",
+"Samantā dhajiniṁ disvā,",
+"Seeing Māra ready with his legions,"
+],
+[
+"snp3.2:18.2",
+"Yuttaṁ māraṁ savāhanaṁ;",
+"surrounded by his bannered forces,"
+],
+[
+"snp3.2:18.3",
+"Yuddhāya paccuggacchāmi,",
+"I shall meet them in battle—"
+],
+[
+"snp3.2:18.4",
+"Mā maṁ ṭhānā acāvayi.",
+"they’ll never make me retreat!"
+],
+[
+"snp3.2:19.1",
+"Yaṁ te taṁ nappasahati,",
+"That army of yours has never been beaten"
+],
+[
+"snp3.2:19.2",
+"Senaṁ loko sadevako;",
+"by the world with all its gods."
+],
+[
+"snp3.2:19.3",
+"Taṁ te paññāya bhecchāmi,",
+"Yet I shall smash it with wisdom,"
+],
+[
+"snp3.2:19.4",
+"Āmaṁ pattaṁva asmanā.",
+"like an unfired pot with a stone."
+],
+[
+"snp3.2:20.1",
+"Vasīkaritvā saṅkappaṁ,",
+"Having brought my thoughts under control,"
+],
+[
+"snp3.2:20.2",
+"Satiñca sūpatiṭṭhitaṁ;",
+"and established mindfulness well,"
+],
+[
+"snp3.2:20.3",
+"Raṭṭhā raṭṭhaṁ vicarissaṁ,",
+"I shall wander from nation to nation,"
+],
+[
+"snp3.2:20.4",
+"Sāvake vinayaṁ puthū.",
+"guiding many disciples."
+],
+[
+"snp3.2:21.1",
+"Te appamattā pahitattā,",
+"Diligent and resolute,"
+],
+[
+"snp3.2:21.2",
+"Mama sāsanakārakā;",
+"following my instructions,"
+],
+[
+"snp3.2:21.3",
+"Akāmassa te gamissanti,",
+"they will proceed despite your will,"
+],
+[
+"snp3.2:21.4",
+"Yattha gantvā na socare”.",
+"to where there is no sorrow.”"
+],
+[
+"snp3.2:22.1",
+"“Satta vassāni bhagavantaṁ,",
+"“For seven years I followed"
+],
+[
+"snp3.2:22.2",
+"Anubandhiṁ padāpadaṁ;",
+"step by step behind the Blessed One."
+],
+[
+"snp3.2:22.3",
+"Otāraṁ nādhigacchissaṁ,",
+"I found no vulnerability"
+],
+[
+"snp3.2:22.4",
+"Sambuddhassa satīmato.",
+"in the mindful Awakened One."
+],
+[
+"snp3.2:23.1",
+"Medavaṇṇaṁva pāsāṇaṁ,",
+"A crow once circled a stone"
+],
+[
+"snp3.2:23.2",
+"Vāyaso anupariyagā;",
+"that looked like a lump of fat."
+],
+[
+"snp3.2:23.3",
+"Apettha muduṁ vindema,",
+"‘Perhaps I’ll find something tender,’ it thought,"
+],
+[
+"snp3.2:23.4",
+"Api assādanā siyā.",
+"‘perhaps there’s something tasty.’"
+],
+[
+"snp3.2:24.1",
+"Aladdhā tattha assādaṁ,",
+"But finding nothing tasty,"
+],
+[
+"snp3.2:24.2",
+"Vāyasetto apakkami;",
+"the crow left that place."
+],
+[
+"snp3.2:24.3",
+"Kākova selamāsajja,",
+"Like the crow that pecked the stone,"
+],
+[
+"snp3.2:24.4",
+"Nibbijjāpema gotamaṁ”.",
+"I leave Gotama disappointed.”"
+],
+[
+"snp3.2:25.1",
+"Tassa sokaparetassa,",
+"So stricken with sorrow"
+],
+[
+"snp3.2:25.2",
+"Vīṇā kacchā abhassatha;",
+"that his harp dropped from his armpit,"
+],
+[
+"snp3.2:25.3",
+"Tato so dummano yakkho,",
+"that spirit, downcast,"
+],
+[
+"snp3.2:25.4",
+"Tatthevantaradhāyathāti.",
+"vanished right there."
+],
+[
+"snp3.2:25.5",
+"Padhānasuttaṁ dutiyaṁ.",
+""
+]
+]
+}

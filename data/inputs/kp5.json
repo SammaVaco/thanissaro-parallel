@@ -1,0 +1,334 @@
+{
+"uid": "kp5",
+"src": "KN__Khp__khp5.html",
+"title": "Khp 5. Maṅgala Sutta — Protection",
+"thanissaro": [
+"I have heard that at one time the Blessed One was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery. Then a certain deva, in the far extreme of the night, her extreme radiance lighting up the entirety of Jeta’s Grove, went to the Blessed One. On arrival, having bowed down to him, she stood to one side. As she was standing there, she addressed him with a verse.",
+"“Many devas & human beings",
+"give thought to protection,",
+"desiring well-being.",
+"Tell, then, the highest protection.”",
+"The Buddha:",
+"“Not consorting with fools,",
+"consorting with the wise,",
+"paying homage to those worthy of homage:",
+"This is the highest protection.",
+"Living in a civilized land,",
+"having made merit in the past,",
+"directing oneself rightly:1",
+"This is the highest protection.",
+"Broad knowledge, skill,",
+"well-mastered discipline,",
+"well-spoken words:",
+"This is the highest protection.",
+"Support for one’s mother & father,2",
+"assistance to one’s wife and children,",
+"consistency in one’s work:",
+"This is the highest protection.",
+"Generosity, living in rectitude,",
+"assistance to one’s relatives,",
+"deeds that are blameless:",
+"This is the highest protection.",
+"Avoiding, abstaining from evil;",
+"refraining from intoxicants,",
+"being heedful of the mental qualities",
+"This is the highest protection.",
+"Respect, humility,",
+"contentment, gratitude,",
+"hearing the Dhamma on timely occasions:",
+"This is the highest protection.",
+"Patience, being easy to instruct,",
+"seeing contemplatives,",
+"discussing the Dhamma on timely occasions:",
+"This is the highest protection.",
+"Austerity, celibacy,",
+"seeing the noble truths,",
+"realizing unbinding:",
+"This is the highest protection.",
+"A mind that, when touched",
+"by the ways of the world,3",
+"is unshaken, sorrowless, dustless, at rest:",
+"This is the highest protection.",
+"When acting in this way,",
+"everywhere undefeated,",
+"people go everywhere in well-being:",
+"This is their highest protection.”"
+],
+"segments": [
+[
+"kp5:0.1",
+"Khuddakapāṭha 5",
+"Basic Passages 5"
+],
+[
+"kp5:0.2",
+"Maṅgalasutta",
+"Blessings"
+],
+[
+"kp5:1.1",
+"Evaṁ me sutaṁ—",
+"So I have heard."
+],
+[
+"kp5:1.2",
+"ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.",
+"At one time the Buddha was staying near Sāvatthī in Jeta’s Grove, Anāthapiṇḍika’s monastery."
+],
+[
+"kp5:1.3",
+"Atha kho aññatarā devatā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṁ jetavanaṁ obhāsetvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ aṭṭhāsi.",
+"Then, late at night, a glorious deity, lighting up the entire Jeta’s Grove, went up to the Buddha, bowed, and stood to one side."
+],
+[
+"kp5:1.4",
+"Ekamantaṁ ṭhitā kho sā devatā bhagavantaṁ gāthāya ajjhabhāsi—",
+"That deity addressed the Buddha in verse:"
+],
+[
+"kp5:2.1",
+"“Bahū devā manussā ca,",
+"“Many gods and humans"
+],
+[
+"kp5:2.2",
+"maṅgalāni acintayuṁ;",
+"have thought about blessings"
+],
+[
+"kp5:2.3",
+"Ākaṅkhamānā sotthānaṁ,",
+"desiring well-being:"
+],
+[
+"kp5:2.4",
+"brūhi maṅgalamuttamaṁ”.",
+"declare the highest blessing.”"
+],
+[
+"kp5:3.1",
+"“Asevanā ca bālānaṁ,",
+"“Not to fraternize with fools,"
+],
+[
+"kp5:3.2",
+"paṇḍitānañca sevanā;",
+"but to fraternize with the wise,"
+],
+[
+"kp5:3.3",
+"Pūjā ca pūjaneyyānaṁ,",
+"and honoring those worthy of honor:"
+],
+[
+"kp5:3.4",
+"etaṁ maṅgalamuttamaṁ.",
+"this is the highest blessing."
+],
+[
+"kp5:4.1",
+"Patirūpadesavāso ca,",
+"Living in a suitable region,"
+],
+[
+"kp5:4.2",
+"pubbe ca katapuññatā;",
+"having made merit in the past,"
+],
+[
+"kp5:4.3",
+"Attasammāpaṇidhi ca,",
+"being rightly resolved in oneself,"
+],
+[
+"kp5:4.4",
+"etaṁ maṅgalamuttamaṁ.",
+"this is the highest blessing."
+],
+[
+"kp5:5.1",
+"Bāhusaccañca sippañca,",
+"Education and a craft,"
+],
+[
+"kp5:5.2",
+"vinayo ca susikkhito;",
+"discipline and training,"
+],
+[
+"kp5:5.3",
+"Subhāsitā ca yā vācā,",
+"and well-spoken speech:"
+],
+[
+"kp5:5.4",
+"etaṁ maṅgalamuttamaṁ.",
+"this is the highest blessing."
+],
+[
+"kp5:6.1",
+"Mātāpituupaṭṭhānaṁ,",
+"Caring for mother and father,"
+],
+[
+"kp5:6.2",
+"puttadārassa saṅgaho;",
+"kindness to children and partners,"
+],
+[
+"kp5:6.3",
+"Anākulā ca kammantā,",
+"and unstressful work:"
+],
+[
+"kp5:6.4",
+"etaṁ maṅgalamuttamaṁ.",
+"this is the highest blessing."
+],
+[
+"kp5:7.1",
+"Dānañca dhammacariyā ca,",
+"Giving and righteous conduct,"
+],
+[
+"kp5:7.2",
+"ñātakānañca saṅgaho;",
+"kindness to relatives,"
+],
+[
+"kp5:7.3",
+"Anavajjāni kammāni,",
+"blameless deeds:"
+],
+[
+"kp5:7.4",
+"etaṁ maṅgalamuttamaṁ.",
+"this is the highest blessing."
+],
+[
+"kp5:8.1",
+"Āratī viratī pāpā,",
+"Desisting and abstaining from evil,"
+],
+[
+"kp5:8.2",
+"majjapānā ca saṁyamo;",
+"avoiding drinking liquor,"
+],
+[
+"kp5:8.3",
+"Appamādo ca dhammesu,",
+"diligence in good qualities:"
+],
+[
+"kp5:8.4",
+"etaṁ maṅgalamuttamaṁ.",
+"this is the highest blessing."
+],
+[
+"kp5:9.1",
+"Gāravo ca nivāto ca,",
+"Respect and placidity,"
+],
+[
+"kp5:9.2",
+"santuṭṭhi ca kataññutā;",
+"contentment and gratitude,"
+],
+[
+"kp5:9.3",
+"Kālena dhammassavanaṁ,",
+"and timely listening to the teaching:"
+],
+[
+"kp5:9.4",
+"etaṁ maṅgalamuttamaṁ.",
+"this is the highest blessing."
+],
+[
+"kp5:10.1",
+"Khantī ca sovacassatā,",
+"Patience, being easy to admonish,"
+],
+[
+"kp5:10.2",
+"samaṇānañca dassanaṁ;",
+"the sight of ascetics,"
+],
+[
+"kp5:10.3",
+"Kālena dhammasākacchā,",
+"and timely discussion of the teaching:"
+],
+[
+"kp5:10.4",
+"etaṁ maṅgalamuttamaṁ.",
+"this is the highest blessing."
+],
+[
+"kp5:11.1",
+"Tapo ca brahmacariyañca,",
+"Fervor and chastity"
+],
+[
+"kp5:11.2",
+"ariyasaccāna dassanaṁ;",
+"seeing the noble truths,"
+],
+[
+"kp5:11.3",
+"Nibbānasacchikiriyā ca,",
+"and realization of extinguishment:"
+],
+[
+"kp5:11.4",
+"etaṁ maṅgalamuttamaṁ.",
+"this is the highest blessing."
+],
+[
+"kp5:12.1",
+"Phuṭṭhassa lokadhammehi,",
+"Though touched by worldly conditions,"
+],
+[
+"kp5:12.2",
+"cittaṁ yassa na kampati;",
+"their mind does not tremble;"
+],
+[
+"kp5:12.3",
+"Asokaṁ virajaṁ khemaṁ,",
+"sorrowless, stainless, secure:"
+],
+[
+"kp5:12.4",
+"etaṁ maṅgalamuttamaṁ.",
+"this is the highest blessing."
+],
+[
+"kp5:13.1",
+"Etādisāni katvāna,",
+"Having completed these things,"
+],
+[
+"kp5:13.2",
+"Sabbattha maparājitā;",
+"undefeated everywhere;"
+],
+[
+"kp5:13.3",
+"Sabbattha sotthiṁ gacchanti,",
+"everywhere they go in safety:"
+],
+[
+"kp5:13.4",
+"Taṁ tesaṁ maṅgalamuttaman”ti.",
+"this is their highest blessing.”"
+],
+[
+"kp5:14.1",
+"Maṅgalasuttaṁ.",
+""
+]
+]
+}

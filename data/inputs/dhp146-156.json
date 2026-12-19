@@ -1,0 +1,372 @@
+{
+"uid": "dhp146-156",
+"src": "KN__Dhp__Ch11.html",
+"title": "Dhp XI : Aging",
+"thanissaro": [
+"What laughter, why joy,",
+"when constantly aflame?",
+"Enveloped in darkness,",
+"don’t you look for a lamp?",
+"146",
+"Look at the beautified image,",
+"a heap of festering wounds, shored up:",
+"ill, but the object",
+"of many resolves,",
+"where there is nothing",
+"lasting or sure.",
+"147",
+"Worn out is this body,",
+"a nest of diseases, dissolving.",
+"This putrid conglomeration",
+"is bound to break up,",
+"for life is hemmed in with death.",
+"148",
+"On seeing these bones",
+"discarded",
+"like gourds in the fall,",
+"pigeon-gray:",
+"what delight?",
+"149",
+"A city made of bones,",
+"plastered over with flesh & blood,",
+"whose hidden treasures are:",
+"pride & contempt,",
+"aging & death.",
+"150",
+"Even royal chariots",
+"well-embellished",
+"get run down,",
+"and so does the body",
+"succumb to old age.",
+"But the Dhamma of the good",
+"doesn’t succumb to old age:",
+"the good let the civilized know.",
+"151",
+"This unlistening man",
+"matures like an ox.",
+"His muscles develop,",
+"his discernment not.",
+"152*",
+"Through the round of many births I roamed",
+"without reward,",
+"without rest,",
+"seeking the house-builder.",
+"Painful is birth again",
+"& again.",
+"House-builder, you’re seen!",
+"You will not build a house again.",
+"All your rafters broken,",
+"the ridge pole dismantled,",
+"immersed in dismantling, the mind",
+"has attained to the end of craving.",
+"153-154*",
+"Neither living the chaste life",
+"nor gaining wealth in their youth,",
+"they waste away like old herons",
+"in a dried-up lake",
+"depleted of fish.",
+"Neither living the chaste life",
+"nor gaining wealth in their youth,",
+"they lie around,",
+"misfired from the bow,",
+"sighing over old times.",
+"155-156"
+],
+"segments": [
+[
+"dhp146:0.1",
+"Khuddakanikāya",
+"Minor Collection"
+],
+[
+"dhp146:0.2",
+"Dhammapada",
+"Sayings of the Dhamma 146–156"
+],
+[
+"dhp146:0.3",
+"Jarāvagga",
+"11. Old Age"
+],
+[
+"dhp146:0.4",
+"Visākhāyasahāyikānaṁvatthu",
+""
+],
+[
+"dhp146:1",
+"Ko nu hāso kimānando,",
+"What is joy, what is laughter,"
+],
+[
+"dhp146:2",
+"niccaṁ pajjalite sati;",
+"when the flames are ever burning?"
+],
+[
+"dhp146:3",
+"Andhakārena onaddhā,",
+"Swathed in darkness,"
+],
+[
+"dhp146:4",
+"padīpaṁ na gavesatha.",
+"would you not seek a light?"
+],
+[
+"dhp147:0",
+"Sirimāvatthu",
+""
+],
+[
+"dhp147:1",
+"Passa cittakataṁ bimbaṁ,",
+"See this fancy puppet,"
+],
+[
+"dhp147:2",
+"arukāyaṁ samussitaṁ;",
+"a body built of sores,"
+],
+[
+"dhp147:3",
+"Āturaṁ bahusaṅkappaṁ,",
+"diseased, obsessed over,"
+],
+[
+"dhp147:4",
+"yassa natthi dhuvaṁ ṭhiti.",
+"in which nothing lasts at all."
+],
+[
+"dhp148:0",
+"Uttarātherīvatthu",
+""
+],
+[
+"dhp148:1",
+"Parijiṇṇamidaṁ rūpaṁ,",
+"This body is decrepit and frail,"
+],
+[
+"dhp148:2",
+"roganīḷaṁ pabhaṅguraṁ;",
+"a nest of disease."
+],
+[
+"dhp148:3",
+"Bhijjati pūtisandeho,",
+"This foul carcass falls apart,"
+],
+[
+"dhp148:4",
+"maraṇantañhi jīvitaṁ.",
+"for life ends in death."
+],
+[
+"dhp149:0",
+"Sambahulaadhimānikabhikkhuvatthu",
+""
+],
+[
+"dhp149:1",
+"Yānimāni apatthāni,",
+"These dove-grey bones"
+],
+[
+"dhp149:2",
+"alābūneva sārade;",
+"are tossed away like"
+],
+[
+"dhp149:3",
+"Kāpotakāni aṭṭhīni,",
+"dried gourds in the autumn—"
+],
+[
+"dhp149:4",
+"tāni disvāna kā rati.",
+"what joy is there in such a sight?"
+],
+[
+"dhp150:0",
+"Janapadakalyāṇīrūpanandātherīvatthu",
+""
+],
+[
+"dhp150:1",
+"Aṭṭhīnaṁ nagaraṁ kataṁ,",
+"In this city built of bones,"
+],
+[
+"dhp150:2",
+"maṁsalohitalepanaṁ;",
+"plastered with flesh and blood,"
+],
+[
+"dhp150:3",
+"Yattha jarā ca maccu ca,",
+"old age and death are stashed away,"
+],
+[
+"dhp150:4",
+"māno makkho ca ohito.",
+"along with conceit and contempt."
+],
+[
+"dhp151:0",
+"Mallikādevīvatthu",
+""
+],
+[
+"dhp151:1",
+"Jīranti ve rājarathā sucittā,",
+"Fancy chariots of kings wear out,"
+],
+[
+"dhp151:2",
+"Atho sarīrampi jaraṁ upeti;",
+"and even this body gets old."
+],
+[
+"dhp151:3",
+"Satañca dhammo na jaraṁ upeti,",
+"But the truth of the good never gets old—"
+],
+[
+"dhp151:4",
+"Santo have sabbhi pavedayanti.",
+"so the good proclaim to the good."
+],
+[
+"dhp152:0",
+"Lāḷudāyītheravatthu",
+""
+],
+[
+"dhp152:1",
+"Appassutāyaṁ puriso,",
+"A person of little learning"
+],
+[
+"dhp152:2",
+"balībaddhova jīrati;",
+"ages like an ox—"
+],
+[
+"dhp152:3",
+"Maṁsāni tassa vaḍḍhanti,",
+"their flesh grows,"
+],
+[
+"dhp152:4",
+"paññā tassa na vaḍḍhati.",
+"but not their wisdom."
+],
+[
+"dhp153:0",
+"Udānavatthu",
+""
+],
+[
+"dhp153:1",
+"Anekajātisaṁsāraṁ,",
+"Transmigrating through countless rebirths,"
+],
+[
+"dhp153:2",
+"sandhāvissaṁ anibbisaṁ;",
+"I’ve journeyed without reward,"
+],
+[
+"dhp153:3",
+"Gahakāraṁ gavesanto,",
+"searching for the house-builder;"
+],
+[
+"dhp153:4",
+"dukkhā jāti punappunaṁ.",
+"painful is birth again and again."
+],
+[
+"dhp154:1",
+"Gahakāraka diṭṭhosi,",
+"I’ve seen you, house-builder!"
+],
+[
+"dhp154:2",
+"puna gehaṁ na kāhasi;",
+"You won’t build a house again!"
+],
+[
+"dhp154:3",
+"Sabbā te phāsukā bhaggā,",
+"Your rafters are all broken,"
+],
+[
+"dhp154:4",
+"gahakūṭaṁ visaṅkhataṁ;",
+"your roof-peak demolished."
+],
+[
+"dhp154:5",
+"Visaṅkhāragataṁ cittaṁ,",
+"The mind, set on demolition,"
+],
+[
+"dhp154:6",
+"taṇhānaṁ khayamajjhagā.",
+"has reached the end of cravings."
+],
+[
+"dhp155:0",
+"Mahādhanaseṭṭhiputtavatthu",
+""
+],
+[
+"dhp155:1",
+"Acaritvā brahmacariyaṁ,",
+"When young they spurned the spiritual path"
+],
+[
+"dhp155:2",
+"aladdhā yobbane dhanaṁ;",
+"and failed to earn any wealth."
+],
+[
+"dhp155:3",
+"Jiṇṇakoñcāva jhāyanti,",
+"Now they brood like old cranes"
+],
+[
+"dhp155:4",
+"khīṇamaccheva pallale.",
+"in a pond bereft of fish."
+],
+[
+"dhp156:1",
+"Acaritvā brahmacariyaṁ,",
+"When young they spurned the spiritual path"
+],
+[
+"dhp156:2",
+"aladdhā yobbane dhanaṁ;",
+"and failed to earn any wealth."
+],
+[
+"dhp156:3",
+"Senti cāpātikhīṇāva,",
+"Now they lie like spent arrows,"
+],
+[
+"dhp156:4",
+"purāṇāni anutthunaṁ.",
+"bemoaning over things past."
+],
+[
+"dhp156:5",
+"Jarāvaggo ekādasamo.",
+""
+]
+]
+}

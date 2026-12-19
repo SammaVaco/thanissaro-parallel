@@ -1,0 +1,188 @@
+an1.21 ok
+an10.165 -> an10.176
+an1.49 -> an1.48
+an10.166 -> an10.177
+an1.48 -> an1.47
+an1.50 -> an1.52
+an10.20 ok
+an11.13 -> an11.12
+an10.196 -> an10.219
+an10.70 ok
+an2.29 -> an2.31
+an2.30 -> an2.31
+an2.61 -> an2.62
+an2.123 -> an2.125
+an2.74 -> an2.75
+an2.31 -> an2.33
+an2.99 -> an2.98
+an2.37 -> an2.38
+an3.105 -> an3.104
+an2.118 -> an2.119
+an3.106 -> an3.105
+an2.36 -> an2.37
+an3.116 -> an3.115
+an3.102 -> an3.101
+an11.16 -> an11.15
+an3.103 -> an3.102
+an3.115 -> an3.114
+an2.35 -> an2.36
+an3.131 -> an3.130
+an3.117 -> an3.116
+an3.101 -> an3.100
+an3.129 -> an3.128
+an3.126 -> an3.125
+an3.50 -> an3.49
+an3.113 -> an3.112
+an3.49 -> an3.48
+an3.53 -> an3.52
+an3.100 -> an3.99
+an3.68 -> an3.67
+an3.112 -> an3.111
+an3.124 -> an3.123
+an3.123 -> an3.122
+an3.63 -> an3.62
+an3.136 -> an3.135
+an3.109 -> an3.108
+an3.137 -> an3.136
+an3.61 -> an3.60
+an3.64 -> an3.63
+an3.122 -> an3.121
+an3.74 -> an3.73
+an3.62 -> an3.61
+an3.72 -> an3.71
+an3.133 -> an3.132
+an3.91 -> an3.90
+an3.85 -> an3.84
+an3.73 -> an3.72
+an3.58 -> an3.57
+an3.90 -> an3.89
+an3.99 -> an3.98
+an4.144 -> an4.141
+an4.99 ok
+an3.70 -> an3.69
+an4.162 ok
+an7.35 -> an7.36
+an7.31 -> an7.32
+an7.54 -> an7.57
+an3.69 -> an3.68
+an3.79 -> an3.78
+an7.51 -> an7.54
+an3.78 -> an3.77
+an7.80 -> an7.83
+an3.95 -> an3.94
+an7.50 -> an7.53
+an3.93 -> an3.92
+sn25.1 ok
+an4.255 -> an4.258
+an7.70 -> an7.74
+snp5.1 -> snp5.2 (scripted)
+snp5.2 -> snp5.3 (scripted)
+snp5.3 -> snp5.4 (scripted)
+snp5.4 -> snp5.5 (scripted)
+snp5.5 -> snp5.6 (scripted)
+snp5.6 -> snp5.7 (scripted)
+snp5.7 -> snp5.8 (scripted)
+snp5.8 -> snp5.9 (scripted)
+snp5.9 -> snp5.10 (scripted)
+snp5.10 -> snp5.11 (scripted)
+snp5.11 -> snp5.12 (scripted)
+snp5.12 -> snp5.13 (scripted)
+snp5.13 -> snp5.14 (scripted)
+snp5.14 -> snp5.15 (scripted)
+snp5.15 -> snp5.16 (scripted)
+snp5.16 -> snp5.17 (scripted)
+an3.104 -> an3.103
+an2.46 -> an2.47
+an3.96 -> an3.95
+an3.110 -> an3.109
+an4.252 -> an4.255
+an7.33 -> an7.34
+an4.163 ok
+an1.329 -> an1.328
+an3.121 -> an3.120
+an4.263 -> an4.262
+an7.21 -> an7.23
+an2.134 -> an2.135
+an3.83 -> an3.82
+an6.70 ok
+an7.48 -> an7.51
+an7.64 -> an7.68
+an9.34 ok
+iti108 ok
+sn22.126 ok
+sn25.7 ok (Than text covers sn25.1-10 in one page; kept sn25.7: intention para + written-out follower conclusion)
+sn35.18 ok
+sn35.191 -> sn35.232
+sn35.200 -> sn35.241
+sn38.12 ok
+sn44.6 ok
+thag2.24 ok
+an2.120 -> an2.121
+an3.71 -> an3.70
+an5.254 ok (Than text covers an5.254-259; only an5.254 aligned)
+an7.47 -> an7.50
+an7.63 -> an7.67
+an8.95 -> an8.80
+iti10 ok (Than text covers iti10-13)
+sn12.62 ok
+sn25.6 ok (Than text covers sn25.1-10)
+sn35.153 -> sn35.154
+sn35.190 -> sn35.231
+sn35.20 ok
+sn35.207 -> sn35.248
+sn38.8 ok
+thag1.6 -> thag1.5
+an7.34 -> an7.35 (Than omits the Buddha's closing repetition)
+an7.56 -> an7.59
+an7.58 -> an7.61
+an8.70 -> an8.63
+an9.42 ok
+an6.71 ok
+an8.103 -> an8.86
+an7.49 -> an7.52
+an7.69 -> an7.72
+an7.60 -> an7.64
+an9.41 ok
+mn10 ok (Thanissaro text is only his MN10 intro essay: para 0 quotes MN12, paras 3/5/6 quote MN10 refrain -> aligned those; MN12/MN121 quotes skipped)
+sn25.10 -> sn25.1 (Thanissaro page covers SN 25.1-10 as one text, titled SN 25:1; mapped to sn25.1, eye + full conclusion)
+sn27.7 ok
+sn35.189 -> sn35.230
+an8.71 -> an8.64
+an9.44 ok
+sn12.35 ok
+an9.40 ok
+sn35.198 -> sn35.239
+sn35.205 -> sn35.246
+iti37 ok
+sn25.2 ok (Than text is a compilation of SN 25.1-10; sn25.2 is the one given in full with refrain)
+sn22.127 -> sn22.126 (Thanissaro gives only the vijja half)
+sn35.145 -> sn35.146
+sn35.19 ok
+sn25.8 -> sn25.1 (Thanissaro's text is a compilation of SN 25.1-10; mapped to 25.1, the only one with the full faith/Dhamma-follower passage)
+sn35.187 -> sn35.228
+sn35.193 -> sn35.234
+sn35.199 -> sn35.240
+iti68 ok
+sn22.142 ok
+sn38.5 ok
+thag1.109 ok
+thag3.9 -> thag3.10
+sn25.9 ok (Than page is a compilation of SN 25.1-10; kept sn25.9: elements para + follower conclusion)
+sn35.188 -> sn35.229
+sn35.202 -> sn35.243
+sn35.206 -> sn35.247
+sn38.6 ok
+thag1.114 ok
+ud5.9 ok
+sn35.197 -> sn35.238
+sn35.204 -> sn35.245
+sn38.13 ok
+sn56.1 ok
+thag2.30 ok
+sn38.14 ok
+sn56.2 ok
+thag3.8 -> thag3.9
+an3.52 -> an3.51
+an3.66 -> an3.65
+an7.46 -> an7.49
+an11.12 -> an11.11 (Thanissaro text lacks Mahānāma's illness)

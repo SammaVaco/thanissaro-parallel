@@ -1,0 +1,506 @@
+{
+"uid": "snp3.1",
+"src": "KN__StNp__StNp3_1.html",
+"title": "3:1 The Going Forth",
+"thanissaro": [
+"I will praise the Going Forth,",
+"how he went forth, the One with Eyes,",
+"how he reasoned and chose the Going Forth.",
+"“Household life is confining,",
+"a realm of dust,",
+"while going forth",
+"is the open air.”",
+"Seeing this, he went forth.",
+"On going forth,",
+"he avoided evil deeds in body.",
+"Abandoning verbal misconduct,",
+"he purified his livelihood.",
+"Then he, the Buddha, went to Rājagaha,",
+"the mountain fortress of the Magadhans,",
+"and wandered for alms,",
+"teeming with the foremost marks.",
+"King Bimbisāra, standing in his palace, saw him,",
+"and on seeing him, consummate in marks,",
+"said this:",
+"“Look at this one, sirs.",
+"How handsome, stately, pure!",
+"How consummate his demeanor!",
+"Mindful, his eyes downcast,",
+"looking only a plow-length before him.",
+"This one’s not like one",
+"from a lowly lineage:",
+"Have the royal messengers hurry",
+"to see where this monk will go.”",
+"They—the messengers dispatched—",
+"followed behind him.",
+"“Where will this monk go?",
+"Where will his dwelling place be?”",
+"As he went from house to house—",
+"well-restrained, his sense-doors guarded,",
+"mindful, alert—",
+"his bowl filled quickly.",
+"Then he, the sage, completing his alms round,",
+"left the city, headed for Mount Paṇḍava.",
+"“That’s where his dwelling will be.”",
+"Seeing him go to his dwelling place,",
+"three messengers sat down,",
+"while one returned to tell the king.",
+"“That monk, your majesty,",
+"on the flank of Paṇḍava,",
+"sits like a tiger, a bull,",
+"a lion in a mountain cleft.”",
+"Hearing the messenger’s words,",
+"the noble-warrior king",
+"straight away set out by royal coach,",
+"for Mount Paṇḍava.",
+"Going as far as the coach would go,",
+"the noble-warrior king",
+"got down from the coach,",
+"went up on foot,",
+"and on arrival sat down.",
+"Sitting there,",
+"he exchanged courteous greetings,",
+"and after giving friendly greetings,",
+"said this:",
+"“Young you are, and youthful,",
+"in the first stage of youth,",
+"consummate in stature & coloring",
+"like a noble-warrior by birth.",
+"You would look glorious",
+"in the vanguard of an army,",
+"arrayed with an elephant squadron.",
+"I offer you wealth : Enjoy it.",
+"I ask your birth : Inform me.”",
+"“Straight ahead, your majesty,",
+"by the foothills of the Himalayas,",
+"is a country consummate",
+"in energy & wealth,",
+"inhabited by Kosalans:",
+"Solar by clan,",
+"Sakyans by birth.",
+"From that lineage I have gone forth,",
+"but not in hope of sensuality.",
+"Seeing the danger in sensuality",
+"—and renunciation as rest—",
+"I go to strive.",
+"That’s where my heart delights.”",
+"vv. 405–424"
+],
+"segments": [
+[
+"snp3.1:0.1",
+"Sutta Nipāta 3.1",
+"Anthology of Discourses 3.1"
+],
+[
+"snp3.1:0.2",
+"Pabbajjāsutta",
+"Going Forth"
+],
+[
+"snp3.1:1.1",
+"“Pabbajjaṁ kittayissāmi,",
+"“I shall extol going forth"
+],
+[
+"snp3.1:1.2",
+"yathā pabbaji cakkhumā;",
+"with the example of the Clear-eyed One,"
+],
+[
+"snp3.1:1.3",
+"Yathā vīmaṁsamāno so,",
+"the course of inquiry that led to"
+],
+[
+"snp3.1:1.4",
+"pabbajjaṁ samarocayi.",
+"his choice to go forth."
+],
+[
+"snp3.1:2.1",
+"Sambādhoyaṁ gharāvāso,",
+"‘This life at home is cramped,"
+],
+[
+"snp3.1:2.2",
+"rajassāyatanaṁ iti;",
+"a realm of dirt.’"
+],
+[
+"snp3.1:2.3",
+"Abbhokāsova pabbajjā,",
+"‘The life of one gone forth is like an open space.’"
+],
+[
+"snp3.1:2.4",
+"iti disvāna pabbaji.",
+"Seeing this, he went forth."
+],
+[
+"snp3.1:3.1",
+"Pabbajitvāna kāyena,",
+"Having gone forth, he shunned"
+],
+[
+"snp3.1:3.2",
+"pāpakammaṁ vivajjayi;",
+"bad deeds of body."
+],
+[
+"snp3.1:3.3",
+"Vacīduccaritaṁ hitvā,",
+"And leaving verbal misconduct behind,"
+],
+[
+"snp3.1:3.4",
+"ājīvaṁ parisodhayi.",
+"he purified his livelihood."
+],
+[
+"snp3.1:4.1",
+"Agamā rājagahaṁ buddho,",
+"The Buddha went to Rājagaha,"
+],
+[
+"snp3.1:4.2",
+"magadhānaṁ giribbajaṁ;",
+"the Mountainfold of the Magadhans."
+],
+[
+"snp3.1:4.3",
+"Piṇḍāya abhihāresi,",
+"He betook himself for alms,"
+],
+[
+"snp3.1:4.4",
+"ākiṇṇavaralakkhaṇo”.",
+"replete with excellent marks."
+],
+[
+"snp3.1:5.1",
+"Tamaddasā bimbisāro,",
+"Bimbisāra saw him"
+],
+[
+"snp3.1:5.2",
+"pāsādasmiṁ patiṭṭhito;",
+"while standing atop his longhouse."
+],
+[
+"snp3.1:5.3",
+"Disvā lakkhaṇasampannaṁ,",
+"Noticing that he was endowed with marks,"
+],
+[
+"snp3.1:5.4",
+"imamatthaṁ abhāsatha.",
+"he said the following:"
+],
+[
+"snp3.1:6.1",
+"“Imaṁ bhonto nisāmetha,",
+"‘Pay heed, sirs, to this one,"
+],
+[
+"snp3.1:6.2",
+"abhirūpo brahā suci;",
+"handsome, majestic, radiant;"
+],
+[
+"snp3.1:6.3",
+"Caraṇena ca sampanno,",
+"accomplished in deportment,"
+],
+[
+"snp3.1:6.4",
+"yugamattañca pekkhati.",
+"he looks just a plough’s length in front."
+],
+[
+"snp3.1:7.1",
+"Okkhittacakkhu satimā,",
+"Eyes downcast, mindful,"
+],
+[
+"snp3.1:7.2",
+"nāyaṁ nīcakulāmiva;",
+"unlike one from a low family."
+],
+[
+"snp3.1:7.3",
+"Rājadūtābhidhāvantu,",
+"Let the king’s messengers run out,"
+],
+[
+"snp3.1:7.4",
+"kuhiṁ bhikkhu gamissati”.",
+"and find where the mendicant will go.’"
+],
+[
+"snp3.1:8.1",
+"Te pesitā rājadūtā,",
+"The messengers sent out"
+],
+[
+"snp3.1:8.2",
+"piṭṭhito anubandhisuṁ;",
+"followed right behind, thinking"
+],
+[
+"snp3.1:8.3",
+"Kuhiṁ gamissati bhikkhu,",
+"‘Where will the mendicant go?"
+],
+[
+"snp3.1:8.4",
+"kattha vāso bhavissati.",
+"Where shall he find a place to stay?’"
+],
+[
+"snp3.1:9.1",
+"Sapadānaṁ caramāno,",
+"Wandering indiscriminately for alms,"
+],
+[
+"snp3.1:9.2",
+"guttadvāro susaṁvuto;",
+"sense doors guarded and well restrained,"
+],
+[
+"snp3.1:9.3",
+"Khippaṁ pattaṁ apūresi,",
+"aware and mindful,"
+],
+[
+"snp3.1:9.4",
+"sampajāno paṭissato.",
+"his bowl was quickly filled."
+],
+[
+"snp3.1:10.1",
+"Piṇḍacāraṁ caritvāna,",
+"Having wandered for alms,"
+],
+[
+"snp3.1:10.2",
+"Nikkhamma nagarā muni;",
+"the sage left the city."
+],
+[
+"snp3.1:10.3",
+"Paṇḍavaṁ abhihāresi,",
+"He betook himself to Mount Paṇḍava,"
+],
+[
+"snp3.1:10.4",
+"Ettha vāso bhavissati.",
+"thinking, ‘Here is the place I shall stay.’"
+],
+[
+"snp3.1:11.1",
+"Disvāna vāsūpagataṁ,",
+"Seeing that he had arrived at a place to stay,"
+],
+[
+"snp3.1:11.2",
+"Tayo dūtā upāvisuṁ;",
+"the messengers withdrew nearby,"
+],
+[
+"snp3.1:11.3",
+"Tesu ekova āgantvā,",
+"but one of them returned"
+],
+[
+"snp3.1:11.4",
+"Rājino paṭivedayi.",
+"to inform the king."
+],
+[
+"snp3.1:12.1",
+"“Esa bhikkhu mahārāja,",
+"‘Great king, the mendicant"
+],
+[
+"snp3.1:12.2",
+"Paṇḍavassa puratthato;",
+"is on the east flank of Mount Paṇḍava."
+],
+[
+"snp3.1:12.3",
+"Nisinno byagghusabhova,",
+"There he sits, like a tiger or a bull,"
+],
+[
+"snp3.1:12.4",
+"Sīhova girigabbhare”.",
+"like a lion in a mountain cave.’"
+],
+[
+"snp3.1:13.1",
+"Sutvāna dūtavacanaṁ,",
+"Hearing the messenger’s report,"
+],
+[
+"snp3.1:13.2",
+"Bhaddayānena khattiyo;",
+"the aristocrat set out"
+],
+[
+"snp3.1:13.3",
+"Taramānarūpo niyyāsi,",
+"hurriedly in his fine chariot"
+],
+[
+"snp3.1:13.4",
+"Yena paṇḍavapabbato.",
+"toward Mount Paṇḍava."
+],
+[
+"snp3.1:14.1",
+"Sa yānabhūmiṁ yāyitvā,",
+"He went as far as vehicles could go,"
+],
+[
+"snp3.1:14.2",
+"Yānā oruyha khattiyo;",
+"then dismounted from his chariot,"
+],
+[
+"snp3.1:14.3",
+"Pattiko upasaṅkamma,",
+"approached on foot,"
+],
+[
+"snp3.1:14.4",
+"Āsajja naṁ upāvisi.",
+"and reaching him, drew near."
+],
+[
+"snp3.1:15.1",
+"Nisajja rājā sammodi,",
+"Seated, the king greeted him"
+],
+[
+"snp3.1:15.2",
+"Kathaṁ sāraṇīyaṁ tato;",
+"and made polite conversation."
+],
+[
+"snp3.1:15.3",
+"Kathaṁ so vītisāretvā,",
+"When the courtesies were over,"
+],
+[
+"snp3.1:15.4",
+"Imamatthaṁ abhāsatha.",
+"he said the following:"
+],
+[
+"snp3.1:16.1",
+"“Yuvā ca daharo cāsi,",
+"‘You are young, just a youth,"
+],
+[
+"snp3.1:16.2",
+"Paṭhamuppattiko susu;",
+"a lad in the prime of life."
+],
+[
+"snp3.1:16.3",
+"Vaṇṇārohena sampanno,",
+"You are endowed with beauty and stature,"
+],
+[
+"snp3.1:16.4",
+"Jātimā viya khattiyo.",
+"like an aristocrat of good birth"
+],
+[
+"snp3.1:17.1",
+"Sobhayanto anīkaggaṁ,",
+"in glory at the army’s head,"
+],
+[
+"snp3.1:17.2",
+"Nāgasaṅghapurakkhato;",
+"surrounded by a troop of elephants."
+],
+[
+"snp3.1:17.3",
+"Dadāmi bhoge bhuñjassu,",
+"I offer you pleasures—enjoy them!"
+],
+[
+"snp3.1:17.4",
+"Jātiṁ akkhāhi pucchito”.",
+"But please tell me of your birth.’"
+],
+[
+"snp3.1:18.1",
+"“Ujuṁ janapado rāja,",
+"‘Up north, O King,"
+],
+[
+"snp3.1:18.2",
+"Himavantassa passato;",
+"on the slopes of the Himalayas,"
+],
+[
+"snp3.1:18.3",
+"Dhanaviriyena sampanno,",
+"full of wealth and strength, lies the land"
+],
+[
+"snp3.1:18.4",
+"Kosalesu niketino.",
+"of one whose abode is among the Kosalans."
+],
+[
+"snp3.1:19.1",
+"Ādiccā nāma gottena,",
+"Their clan is named for the Sun,"
+],
+[
+"snp3.1:19.2",
+"Sākiyā nāma jātiyā;",
+"they are Sakyans by birth."
+],
+[
+"snp3.1:19.3",
+"Tamhā kulā pabbajitomhi,",
+"I have gone forth from that family—"
+],
+[
+"snp3.1:19.4",
+"Na kāme abhipatthayaṁ.",
+"I do not yearn for sensual pleasure."
+],
+[
+"snp3.1:20.1",
+"Kāmesvādīnavaṁ disvā,",
+"Seeing the danger in sensual pleasures,"
+],
+[
+"snp3.1:20.2",
+"Nekkhammaṁ daṭṭhu khemato;",
+"seeing renunciation as sanctuary,"
+],
+[
+"snp3.1:20.3",
+"Padhānāya gamissāmi,",
+"I shall go on to strive;"
+],
+[
+"snp3.1:20.4",
+"Ettha me rañjatī mano”ti.",
+"that is where my mind delights.’”"
+],
+[
+"snp3.1:20.5",
+"Pabbajjāsuttaṁ paṭhamaṁ.",
+""
+]
+]
+}
